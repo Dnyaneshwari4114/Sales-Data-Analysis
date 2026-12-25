@@ -1,0 +1,1246 @@
+order_id,order_date,customer_name,city,product,category,quantity,unit_price
+ORD00736,16-Nov-2025,Vivaan Patil,Nagpur,headphones ,Electronics,2,1500
+ORD00443,09/07/2025,Neha Joshi,Nashik,Backpack,Accessories,4,1200
+ORD01118,13/11/2025,Diya Joshi,,Pen Set,Stationery,3,150
+ORD00334,2025-05-28,Sneha Mehta,Solapur,Office Chair,Furniture,4,6500
+ORD00328,07/08/2025,Aditya Kulkarni,Nagpur,Backpack,Accessories,5,1200
+ORD00651,2025-11-10,Neha Joshi,,Mouse,Accessories,5,500
+ORD01027,2025-03-10,Vivaan Joshi,Nashik,Pen Set,Stationery,2,150
+ORD00082,04-Aug-2025,Vivaan Sharma,Nagpur,Notebook Pack,Stationery,2,250
+ORD00044,08/10/2025,Neha Joshi,Nashik,Headphones,Electronics,5,1500
+ORD00946,15/02/2025,Kabir Joshi,Nagpur,Mouse,Accessories,3,500
+ORD00938,08-Jun-2025,Sneha Deshmukh,Pune,Mouse,Accessories,2,500
+ORD00478,17/07/2025,Diya Sharma,Nagpur,Headphones,Electronics,2,1500
+ORD01036,05/10/2025,Isha Patil,Nashik,Pen Set,Stationery,1,150
+ORD00970,01/02/2025,Priya Patil,Nagpur,Keyboard,Accessories,1,900
+ORD00494,29/09/2025,Isha Mehta,Pune,Headphones,Electronics,1,1500
+ORD00211,11-Apr-2025,Diya Patil,Pune,Pen Set,Stationery,1,150
+ORD01047,2025-01-28,Isha Joshi,Pune,Study Table,Furniture,5,5200
+ORD00298,05/11/2025,  KABIR PATIL ,Nagpur,Study Table,Furniture,3,5200
+ORD00248,27-Jul-2025,Aarav Mehta,Solapur,Office Chair,Furniture,5,6500
+ORD00953,09/01/2025,Vivaan Patil,Nagpur,Pen Set,Stationery,1,150
+ORD00199,2025-12-23,Sneha Sharma,Nashik,Mouse,Accessories,4,500
+ORD01053,2025-09-23,Neha Joshi,Nashik,Pen Set,Stationery,1,150
+ORD01182,12/06/2025,Kabir Mehta,Nashik,Mouse,Accessories,2,500
+ORD00463,19-Jul-2025,Sneha Patil,Solapur,Office Chair,Furniture,5,6500
+ORD00722,2025-01-22,Rohan Kulkarni,Nagpur,Office Chair,Furniture,5,6500
+ORD00616,2025-10-19,Isha Deshmukh,,Keyboard,Accessories,2,900
+ORD00219,20/08/2025,Neha Kulkarni,Pune,Mouse,Accessories,3,500
+ORD00827,14-Jul-2025,Aarav Kulkarni,Nashik,Study Table,Furniture,3,5200
+ORD00559,2025-06-22,Aditya Kulkarni,Nagpur,Pen Set,Stationery,1,150
+ORD00366,2025-07-21,Isha Patil,Nashik,Backpack,Accessories,4,1200
+ORD00466,23-May-2025,Diya Mehta,Solapur,Smartphone,Electronics,1,18000
+ORD00808,2025-09-20,  ADITYA SHARMA ,,Study Table,Furniture,4,5200
+ORD00234,2025-07-08,Rohan Kulkarni,Nagpur,Mouse,Accessories,1,500
+ORD00169,04-Jan-2025,Sneha Joshi,Nashik,Headphones,Electronics,3,1500
+ORD00644,13/08/2025,  AARAV KULKARNI ,Nashik,Study Table,Furniture,3,5200
+ORD00295,26/11/2025,Priya Deshmukh,Nashik,Pen Set,Stationery,5,150
+ORD00423,04/02/2025,Isha Sharma,Mumbai,Headphones,Electronics,4,1500
+ORD00527,06-Jun-2025,Aarav Patil,Pune,mouse ,Accessories,2,
+ORD00582,18/11/2025,  VIVAAN PATIL ,Nagpur,Study Table,Furniture,3,5200
+ORD00291,2025-06-20,Aarav Kulkarni,Nashik,keyboard ,Accessories,1,900
+ORD00421,18/06/2025,Sneha Mehta,Solapur,Notebook Pack,Stationery,3,250
+ORD00271,05/01/2025,Neha Joshi,Nashik,Notebook Pack,Stationery,3,250
+ORD00377,2025-06-09,Aarav Mehta,Solapur,Notebook Pack,Stationery,1,250
+ORD00520,2025-07-23,Neha Mehta,Nagpur,Keyboard,Accessories,1,900
+ORD01024,2025-03-04,Diya Kulkarni,Pune,Pen Set,Stationery,1,150
+ORD00598,29/06/2025,Neha Sharma,Pune,Backpack,Accessories,4,1200
+ORD01129,20/04/2025,Vivaan Deshmukh,Nashik,keyboard ,Accessories,4,900
+ORD00430,2025-01-10,Aarav Deshmukh,Nashik,Notebook Pack,Stationery,5,250
+ORD00908,2025-09-22,Aarav Joshi,Nagpur,Pen Set,Stationery,1,150
+ORD00426,2025-12-05,Neha Deshmukh,Nagpur,Office Chair,Furniture,4,6500
+ORD00600,25/06/2025,Aditya Deshmukh,Pune,Pen Set,Stationery,3,150
+ORD01109,30/06/2025,Rohan Patil,Nagpur,Mouse,Accessories,3,500
+ORD00980,14-Apr-2025,Kabir Joshi,Nagpur,Office Chair,Furniture,1,6500
+ORD00050,2025-12-29,Neha Deshmukh,Nagpur,Pen Set,Stationery,4,150
+ORD00568,19/01/2025,Kabir Deshmukh,Mumbai,Notebook Pack,Stationery,2,250
+ORD00299,02/03/2025,Isha Sharma,Mumbai,Keyboard,Accessories,1,900
+ORD00939,18-Mar-2025,Priya Kulkarni,Solapur,Office Chair,Furniture,,6500
+ORD00297,22/04/2025,Neha Joshi,Nashik,Office Chair,Furniture,1,6500
+ORD00436,09-Nov-2025,Priya Mehta,Solapur,Headphones,Electronics,,1500
+ORD00362,07/12/2025,Kabir Deshmukh,Mumbai,Pen Set,Stationery,1,150
+ORD00747,22/09/2025,Aarav Deshmukh,Nashik,Pen Set,Stationery,4,150
+ORD00079,2025-12-03,Neha Patil,Nashik,Headphones,Electronics,2,1500
+ORD00064,2025-05-26,Aarav Deshmukh,Nashik,Keyboard,Accessories,3,900
+ORD01125,2025-07-11,Vivaan Joshi,Nashik,Pen Set,Stationery,5,150
+ORD01120,2025-12-11,Neha Joshi,Nashik,Mouse,Accessories,2,500
+ORD00395,24-Jul-2025,Sneha Joshi,Nashik,Mouse,Accessories,2,500
+ORD00515,21-Jul-2025,Priya Kulkarni,Solapur,Pen Set,Stationery,1,150
+ORD01014,13/06/2025,Aarav Kulkarni,Nashik,laptop ,Electronics,5,45000
+ORD00766,2025-12-26,Sneha Mehta,Solapur,Headphones,Electronics,1,1500
+ORD00077,25/01/2025,Kabir Deshmukh,Mumbai,Office Chair,Furniture,1,6500
+ORD00324,13/04/2025,Rohan Deshmukh,Nashik,Smartphone,Electronics,3,18000
+ORD00753,2025-11-21,Vivaan Mehta,Nashik,Notebook Pack,Stationery,1,250
+ORD00129,11/01/2025,  KABIR KULKARNI ,Pune,Keyboard,Accessories,1,900
+ORD01036,05/10/2025,Isha Patil,Nashik,Pen Set,Stationery,1,150
+ORD00561,15/10/2025,Isha Patil,Nashik,Mouse,Accessories,5,500
+ORD00597,02-Jul-2025,Isha Joshi,Pune,Study Table,Furniture,5,5200
+ORD00986,30-Mar-2025,Priya Joshi,Pune,Smartphone,Electronics,3,18000
+ORD00945,26/04/2025,Rohan Patil,Nagpur,headphones ,Electronics,3,1500
+ORD00713,23-Nov-2025,Kabir Kulkarni,Pune,Mouse,Accessories,2,500
+ORD00895,2025-04-02,Sneha Patil,Solapur,Headphones,Electronics,5,1500
+ORD01028,04/04/2025,Aditya Deshmukh,Pune,Notebook Pack,Stationery,4,250
+ORD01134,2025-10-27,Vivaan Sharma,Nagpur,Office Chair,Furniture,3,6500
+ORD00045,2025-03-26,Neha Deshmukh,Nagpur,Smartphone,Electronics,3,18000
+ORD00738,23/01/2025,Kabir Joshi,Nagpur,Mouse,Accessories,2,500
+ORD00810,06-Feb-2025,Priya Deshmukh,Nashik,Keyboard,Accessories,3,900
+ORD00507,25/04/2025,Diya Deshmukh,Nashik,Keyboard,Accessories,1,900
+ORD00032,2025-06-01,Priya Kulkarni,Solapur,Smartphone,Electronics,3,18000
+ORD00530,28-Jul-2025,Isha Deshmukh,Solapur,Pen Set,Stationery,1,150
+ORD00595,29-Sep-2025,Kabir Sharma,Nagpur,keyboard ,Accessories,5,900
+ORD00623,28-Aug-2025,Rohan Kulkarni,Nagpur,Keyboard,Accessories,1,900
+ORD00124,11/06/2025,Sneha Patil,Solapur,Keyboard,Accessories,5,900
+ORD00087,2025-07-11,Neha Sharma,Pune,Headphones,Electronics,5,
+ORD00975,24-Feb-2025,Diya Mehta,,Pen Set,,3,150
+ORD00771,04/03/2025,Sneha Sharma,Nashik,Smartphone,Electronics,4,18000
+ORD00559,2025-06-22,Aditya Kulkarni,Nagpur,Pen Set,Stationery,1,150
+ORD00102,11-Nov-2025,Isha Patil,Nashik,Headphones,Electronics,4,1500
+ORD00671,14/04/2025,Neha Patil,,Notebook Pack,Stationery,4,250
+ORD00343,29-Nov-2025,Neha Patil,Nashik,Headphones,Electronics,3,1500
+ORD01040,2025-09-17,Aarav Deshmukh,Nashik,Pen Set,Stationery,1,150
+ORD00552,16-Apr-2025,Aditya Sharma,Solapur,Headphones,Electronics,2,1500
+ORD00309,2025-12-10,Aarav Joshi,Nagpur,Pen Set,Stationery,4,150
+ORD01006,2025-12-23,Rohan Patil,Nagpur,Backpack,Accessories,4,1200
+ORD00918,2025-02-07,Priya Mehta,Solapur,Study Table,Furniture,2,5200
+ORD01132,27/05/2025,Diya Patil,Pune,Headphones,Electronics,3,1500
+ORD00826,20/01/2025,Kabir Joshi,,Pen Set,Stationery,5,150
+ORD00114,24/11/2025,Priya Joshi,Pune,Notebook Pack,Stationery,2,250
+ORD00579,2025-02-13,Diya Mehta,Solapur,Smartphone,Electronics,5,18000
+ORD00383,19/06/2025,Priya Patil,Nagpur,Mouse,Accessories,2,500
+ORD01167,02/11/2025,Sneha Deshmukh,Pune,Backpack,Accessories,1,1200
+ORD01115,09/11/2025,Kabir Deshmukh,Mumbai,Headphones,Electronics,,1500
+ORD00467,2025-10-12,  ISHA DESHMUKH ,Solapur,Mouse,Accessories,5,500
+ORD00666,2025-05-24,  SNEHA SHARMA ,Nashik,Notebook Pack,Stationery,2,250
+ORD00779,31-Aug-2025,Diya Patil,Pune,Notebook Pack,Stationery,2,250
+ORD00975,24-Feb-2025,Diya Mehta,,Pen Set,,3,150
+ORD00514,30/06/2025,Vivaan Deshmukh,Nashik,Mouse,Accessories,3,500
+ORD00124,11/06/2025,Sneha Patil,Solapur,Keyboard,Accessories,5,900
+ORD00977,2025-04-01,Sneha Sharma,Nashik,Pen Set,Stationery,4,150
+ORD00052,26/04/2025,Vivaan Deshmukh,Nashik,Notebook Pack,Stationery,4,250
+ORD00071,30/10/2025,Rohan Mehta,Pune,Notebook Pack,Stationery,2,250
+ORD00286,18-May-2025,Sneha Joshi,Nashik,Mouse,Accessories,1,500
+ORD00024,18/12/2025,Sneha Joshi,Nashik,Pen Set,,4,150
+ORD00529,01-Nov-2025,Priya Joshi,Pune,Keyboard,Accessories,1,900
+ORD00193,13/11/2025,Vivaan Kulkarni,Solapur,Headphones,Electronics,4,1500
+ORD00594,2025-02-01,Vivaan Joshi,Nashik,Keyboard,Accessories,3,900
+ORD00108,2025-03-04,Diya Deshmukh,Nashik,Office Chair,Furniture,3,6500
+ORD00059,2025-01-06,Neha Joshi,Nashik,Keyboard,Accessories,1,900
+ORD00399,2025-03-04,Priya Deshmukh,Nashik,Pen Set,Stationery,3,150
+ORD01101,11-Dec-2025,Aarav Deshmukh,Nashik,Keyboard,Accessories,1,900
+ORD01089,27/06/2025,Rohan Joshi,Nagpur,Pen Set,Stationery,4,150
+ORD01140,04-Oct-2025,Aditya Mehta,Nagpur,mouse ,Accessories,5,500
+ORD00487,24-Nov-2025,Vivaan Mehta,Nashik,Backpack,Accessories,1,1200
+ORD00950,27/05/2025,Diya Joshi,Mumbai,Backpack,Accessories,1,1200
+ORD01063,10-May-2025,Rohan Kulkarni,Nagpur,Laptop,Electronics,2,45000
+ORD00630,22-Sep-2025,Diya Joshi,Mumbai,Office Chair,Furniture,5,6500
+ORD00576,2025-07-31,Neha Deshmukh,Nagpur,Headphones,Electronics,5,1500
+ORD00278,24-Sep-2025,Aditya Kulkarni,Nagpur,Notebook Pack,Stationery,3,250
+ORD00622,2025-01-08,Diya Deshmukh,,Mouse,Accessories,1,500
+ORD00414,30-Jun-2025,Isha Sharma,Mumbai,Pen Set,Stationery,2,150
+ORD00156,20/07/2025,Sneha Joshi,Nashik,Mouse,Accessories,4,500
+ORD00534,30-May-2025,  ISHA KULKARNI ,Nashik,Backpack,Accessories,5,1200
+ORD00744,06/06/2025,Priya Patil,Nagpur,Notebook Pack,Stationery,,250
+ORD00055,14-Feb-2025,Aarav Sharma,Nagpur,Pen Set,Stationery,1,150
+ORD01116,04/06/2025,Priya Sharma,Mumbai,Laptop,Electronics,5,45000
+ORD00347,09-Jan-2025,Isha Joshi,Pune,Mouse,Accessories,5,500
+ORD00057,13-Mar-2025,Aarav Joshi,Nagpur,Mouse,Accessories,4,500
+ORD00110,2025-10-19,Neha Sharma,Pune,Backpack,Accessories,3,1200
+ORD00923,17/08/2025,Isha Sharma,Mumbai,Mouse,Accessories,4,500
+ORD00935,18-Jun-2025,  ISHA JOSHI ,Pune,Notebook Pack,Stationery,4,250
+ORD00175,08-Mar-2025,Sneha Patil,Solapur,Pen Set,Stationery,1,150
+ORD00788,03/10/2025,Sneha Joshi,Nashik,Mouse,Accessories,1,500
+ORD00221,14/04/2025,Neha Deshmukh,Nagpur,Pen Set,Stationery,2,150
+ORD00585,06-Apr-2025,Priya Deshmukh,Nashik,Headphones,Electronics,2,1500
+ORD00332,2025-07-13,Vivaan Kulkarni,Solapur,Notebook Pack,Stationery,2,250
+ORD00662,10/06/2025,Rohan Patil,Nagpur,Mouse,Accessories,3,500
+ORD01103,11-Jul-2025,Sneha Joshi,Nashik,Pen Set,Stationery,2,150
+ORD01136,25/07/2025,Diya Kulkarni,Pune,Mouse,Accessories,2,500
+ORD00772,2025-04-16,Neha Joshi,Nashik,Notebook Pack,Stationery,1,250
+ORD00333,12-Dec-2025,Sneha Kulkarni,Mumbai,Mouse,Accessories,4,500
+ORD00452,29/12/2025,Sneha Deshmukh,Pune,Pen Set,Stationery,1,
+ORD00627,2025-10-21,Vivaan Kulkarni,Solapur,Pen Set,,1,150
+ORD00410,2025-10-27,Diya Patil,Pune,Backpack,Accessories,5,1200
+ORD00536,2025-05-31,Diya Kulkarni,Pune,Mouse,Accessories,5,500
+ORD00725,2025-11-23,Rohan Kulkarni,Nagpur,Headphones,Electronics,2,1500
+ORD00893,22/11/2025,Isha Patil,Nashik,Keyboard,Accessories,1,900
+ORD00885,26/02/2025,Rohan Deshmukh,Nashik,Office Chair,Furniture,2,6500
+ORD00197,15/02/2025,Aarav Patil,Pune,Smartphone,Electronics,4,18000
+ORD00944,17-Jun-2025,Aarav Patil,Pune,Mouse,Accessories,3,500
+ORD00276,21/06/2025,Sneha Joshi,Nashik,Notebook Pack,Stationery,5,250
+ORD00171,2025-12-28,Neha Sharma,Pune,Office Chair,Furniture,5,6500
+ORD00232,2025-12-17,Neha Joshi,Nashik,Headphones,Electronics,1,1500
+ORD01025,2025-12-17,Aarav Kulkarni,Nashik,Notebook Pack,Stationery,4,250
+ORD00209,08-Nov-2025,Vivaan Patil,Nagpur,mouse ,Accessories,5,500
+ORD00307,16/11/2025,Isha Deshmukh,Solapur,Mouse,Accessories,3,500
+ORD00425,03/10/2025,Priya Kulkarni,Solapur,Keyboard,Accessories,5,900
+ORD00610,15-Apr-2025,  PRIYA SHARMA ,Mumbai,Keyboard,Accessories,2,900
+ORD00304,2025-02-06,Priya Sharma,Mumbai,Keyboard,Accessories,5,900
+ORD00241,06/04/2025,Isha Sharma,Mumbai,Mouse,Accessories,2,500
+ORD01146,17/10/2025,Aarav Mehta,Solapur,Study Table,Furniture,2,5200
+ORD00483,2025-06-09,Neha Joshi,Nashik,Pen Set,Stationery,3,150
+ORD00210,20/04/2025,Neha Patil,Nashik,Office Chair,Furniture,2,6500
+ORD00245,2025-01-18,  ADITYA PATIL ,Solapur,Headphones,Electronics,5,1500
+ORD00913,2025-06-12,Isha Patil,Nashik,Notebook Pack,Stationery,5,250
+ORD00011,01-Sep-2025,Vivaan Joshi,Nashik,Backpack,Accessories,3,1200
+ORD00148,23-Jun-2025,Neha Patil,Nashik,Headphones,Electronics,1,1500
+ORD00353,2025-10-07,Neha Mehta,Nagpur,Notebook Pack,Stationery,3,250
+ORD00991,30/10/2025,Aditya Sharma,Solapur,Office Chair,Furniture,2,6500
+ORD00694,01-Mar-2025,Isha Sharma,Mumbai,Backpack,Accessories,3,1200
+ORD00586,04-Nov-2025,Priya Mehta,Solapur,Mouse,Accessories,4,500
+ORD01158,28/07/2025,Neha Deshmukh,Nagpur,Laptop,Electronics,4,45000
+ORD00468,2025-08-12,Kabir Joshi,Nagpur,Smartphone,Electronics,1,18000
+ORD00545,13/10/2025,Vivaan Joshi,Nashik,Keyboard,Accessories,5,900
+ORD00992,30/09/2025,Rohan Deshmukh,Nashik,Smartphone,Electronics,4,18000
+ORD01078,2025-09-12,Diya Kulkarni,Pune,Smartphone,Electronics,3,18000
+ORD00290,15/03/2025,Vivaan Deshmukh,Nashik,Headphones,Electronics,3,1500
+ORD00677,17-Feb-2025,Aarav Sharma,Nagpur,smartphone ,Electronics,5,18000
+ORD00721,12/02/2025,Neha Joshi,Nashik,Office Chair,Furniture,4,6500
+ORD00860,2025-03-26,Kabir Patil,Nagpur,notebook pack ,Stationery,2,250
+ORD00412,13-Dec-2025,Vivaan Deshmukh,,Office Chair,Furniture,5,6500
+ORD00382,02/10/2025,Sneha Sharma,Nashik,Backpack,Accessories,4,1200
+ORD00680,21-Dec-2025,Neha Mehta,Nagpur,Keyboard,Accessories,,900
+ORD00136,15-Mar-2025,Vivaan Kulkarni,Solapur,Headphones,Electronics,3,1500
+ORD00351,31-Mar-2025,Kabir Patil,Nagpur,Pen Set,Stationery,5,150
+ORD00368,08-Jul-2025,Aarav Sharma,Nagpur,Headphones,Electronics,4,1500
+ORD00973,2025-04-29,Diya Sharma,Nagpur,notebook pack ,Stationery,5,250
+ORD01046,2025-09-10,Aarav Kulkarni,Nashik,Headphones,Electronics,1,1500
+ORD00701,15/03/2025,Rohan Sharma,Nagpur,Notebook Pack,Stationery,5,250
+ORD00554,25-May-2025,Kabir Kulkarni,Pune,notebook pack ,Stationery,5,250
+ORD00159,2025-07-09,Priya Joshi,Pune,Notebook Pack,Stationery,2,250
+ORD00141,16/01/2025,Aarav Patil,Pune,Pen Set,Stationery,4,150
+ORD00036,09/01/2025,Rohan Mehta,Pune,Pen Set,Stationery,3,150
+ORD00313,14/12/2025,Kabir Joshi,Nagpur,Headphones,Electronics,3,1500
+ORD00329,2025-05-06,Isha Sharma,Mumbai,Headphones,Electronics,4,
+ORD00917,05/04/2025,Diya Patil,Pune,Headphones,Electronics,1,1500
+ORD01080,2025-10-06,Neha Deshmukh,Nagpur,Pen Set,Stationery,1,150
+ORD00287,2025-03-01,  SNEHA SHARMA ,Nashik,Notebook Pack,Stationery,2,250
+ORD01175,2025-05-06,Rohan Deshmukh,Nashik,Backpack,Accessories,2,1200
+ORD00066,04/12/2025,Neha Kulkarni,Pune,Laptop,Electronics,3,45000
+ORD00378,27/08/2025,Sneha Joshi,Nashik,Notebook Pack,Stationery,1,250
+ORD00746,2025-02-16,Aarav Sharma,Nagpur,Notebook Pack,Stationery,3,250
+ORD00672,06-Dec-2025,Rohan Deshmukh,Nashik,Pen Set,Stationery,1,150
+ORD00921,02/11/2025,Isha Joshi,Pune,Smartphone,Electronics,4,18000
+ORD00364,19/11/2025,Vivaan Deshmukh,Nashik,Notebook Pack,Stationery,1,250
+ORD00097,19-Apr-2025,Rohan Joshi,Nagpur,Pen Set,Stationery,5,150
+ORD00185,08-Feb-2025,Isha Sharma,Mumbai,Mouse,Accessories,5,500
+ORD00963,31-Mar-2025,Kabir Sharma,Nagpur,Pen Set,Stationery,1,150
+ORD01160,23/10/2025,Vivaan Sharma,Nagpur,Notebook Pack,Stationery,2,250
+ORD00164,29/10/2025,Vivaan Joshi,Nashik,Pen Set,Stationery,2,150
+ORD00462,11-Dec-2025,Sneha Kulkarni,Mumbai,Headphones,Electronics,4,1500
+ORD00222,2025-04-29,Isha Kulkarni,Nashik,Pen Set,Stationery,3,150
+ORD01008,2025-02-05,Vivaan Mehta,Nashik,Study Table,Furniture,4,5200
+ORD00157,12-May-2025,Isha Sharma,Mumbai,Backpack,Accessories,4,1200
+ORD00632,12-May-2025,  PRIYA DESHMUKH ,Nashik,Keyboard,Accessories,1,900
+ORD00705,07-Oct-2025,Diya Sharma,Nagpur,Notebook Pack,Stationery,2,250
+ORD00619,02/05/2025,Kabir Patil,Nagpur,Mouse,Accessories,1,500
+ORD00723,2025-01-25,Aarav Patil,Pune,Backpack,Accessories,2,1200
+ORD00200,31/01/2025,Aditya Joshi,Mumbai,Office Chair,Furniture,5,6500
+ORD00573,2025-09-29,Sneha Deshmukh,,Backpack,Accessories,3,1200
+ORD01012,2025-11-19,Diya Kulkarni,Pune,Mouse,Accessories,3,500
+ORD01050,2025-05-14,Priya Joshi,Pune,Laptop,Electronics,3,45000
+ORD00940,24-Jan-2025,Isha Mehta,Pune,Notebook Pack,Stationery,,250
+ORD00345,2025-04-04,  PRIYA JOSHI ,Pune,Study Table,Furniture,2,5200
+ORD00244,2025-06-18,Vivaan Mehta,Nashik,Notebook Pack,Stationery,1,250
+ORD00381,24/05/2025,Vivaan Sharma,Nagpur,Notebook Pack,Stationery,2,250
+ORD00260,2025-03-05,Aarav Kulkarni,Nashik,Backpack,Accessories,5,1200
+ORD00924,2025-10-09,Priya Kulkarni,Solapur,Pen Set,Stationery,3,150
+ORD01145,03-Jan-2025,Sneha Joshi,Nashik,Keyboard,Accessories,4,900
+ORD01061,09-May-2025,Aditya Sharma,Solapur,Notebook Pack,Stationery,4,250
+ORD01191,2025-04-15,Aditya Deshmukh,Pune,Headphones,Electronics,3,1500
+ORD00424,23-May-2025,Neha Deshmukh,Nagpur,Keyboard,Accessories,3,900
+ORD00625,06/11/2025,Aarav Sharma,Nagpur,Headphones,Electronics,4,
+ORD00391,26/07/2025,Aarav Patil,Pune,Office Chair,Furniture,5,6500
+ORD00255,26-Apr-2025,Aditya Joshi,Mumbai,Smartphone,Electronics,1,18000
+ORD01055,2025-07-22,Rohan Joshi,Nagpur,Notebook Pack,Stationery,4,250
+ORD01030,03-Sep-2025,Priya Kulkarni,Solapur,Keyboard,Accessories,2,900
+ORD00310,08/07/2025,Sneha Sharma,Nashik,Backpack,Accessories,3,1200
+ORD00851,10/01/2025,Sneha Deshmukh,Pune,Pen Set,Stationery,1,150
+ORD00562,2025-11-19,Vivaan Deshmukh,Nashik,Keyboard,,4,900
+ORD00803,03/08/2025,Aarav Kulkarni,Nashik,Notebook Pack,Stationery,3,250
+ORD00887,2025-04-04,Diya Deshmukh,Nashik,backpack ,Accessories,5,1200
+ORD00179,25-Aug-2025,Isha Kulkarni,Nashik,Notebook Pack,Stationery,4,250
+ORD01122,11-Jan-2025,Aditya Joshi,Mumbai,Notebook Pack,Stationery,5,250
+ORD00927,2025-03-09,Priya Mehta,Solapur,Headphones,Electronics,1,1500
+ORD00266,2025-01-07,Diya Mehta,Solapur,Office Chair,Furniture,2,6500
+ORD00988,27-Oct-2025,Neha Sharma,Pune,Keyboard,Accessories,3,900
+ORD00981,2025-06-21,Rohan Kulkarni,Nagpur,Notebook Pack,Stationery,1,250
+ORD00089,2025-11-04,Kabir Joshi,Nagpur,Pen Set,Stationery,5,150
+ORD01099,09-Aug-2025,Isha Kulkarni,Nashik,pen set ,Stationery,3,150
+ORD01068,10/02/2025,Rohan Joshi,Nagpur,Backpack,Accessories,1,1200
+ORD00448,2025-12-12,Isha Patil,Nashik,Mouse,Accessories,5,500
+ORD00809,2025-08-17,Priya Mehta,Solapur,Backpack,Accessories,4,1200
+ORD00661,18/01/2025,Diya Sharma,Nagpur,Keyboard,Accessories,1,900
+ORD00615,26-Dec-2025,Rohan Joshi,Nagpur,Pen Set,Stationery,5,150
+ORD01179,22-Dec-2025,Rohan Mehta,Pune,Notebook Pack,Stationery,5,250
+ORD00804,03/10/2025,Aditya Deshmukh,Pune,Pen Set,Stationery,,
+ORD00267,15/11/2025,Kabir Joshi,Nagpur,Keyboard,Accessories,4,900
+ORD00060,2025-09-05,  AARAV SHARMA ,Nagpur,Headphones,Electronics,3,1500
+ORD00606,17/08/2025,Vivaan Patil,Nagpur,Mouse,Accessories,4,500
+ORD00755,11/08/2025,  ISHA MEHTA ,Pune,Keyboard,Accessories,2,900
+ORD00707,2025-10-09,Vivaan Joshi,Nashik,Headphones,Electronics,4,1500
+ORD00553,03/07/2025,Sneha Patil,Solapur,Backpack,Accessories,3,1200
+ORD00359,20/02/2025,Rohan Joshi,Nagpur,Notebook Pack,Stationery,1,250
+ORD00674,2025-05-03,Priya Mehta,Solapur,Pen Set,Stationery,1,150
+ORD00789,06-Aug-2025,Sneha Patil,Solapur,Pen Set,Stationery,2,150
+ORD00906,13-Oct-2025,Vivaan Deshmukh,Nashik,Headphones,Electronics,1,1500
+ORD00794,07-Dec-2025,  ISHA JOSHI ,Pune,Notebook Pack,Stationery,5,250
+ORD00706,06-Dec-2025,Aarav Deshmukh,Nashik,Headphones,Electronics,5,1500
+ORD00773,2025-11-11,Neha Mehta,Nagpur,Pen Set,Stationery,1,150
+ORD00356,30/05/2025,Sneha Kulkarni,Mumbai,Keyboard,Accessories,5,900
+ORD00084,07/11/2025,  PRIYA MEHTA ,Solapur,Smartphone,Electronics,1,18000
+ORD00130,2025-10-11,Kabir Kulkarni,Pune,Headphones,Electronics,5,1500
+ORD00668,08-Jul-2025,Aditya Sharma,Solapur,Mouse,Accessories,3,500
+ORD01157,24-May-2025,  SNEHA JOSHI ,Nashik,Pen Set,Stationery,3,150
+ORD00972,03-Mar-2025,Neha Mehta,Nagpur,Keyboard,Accessories,3,900
+ORD00756,15/01/2025,Aditya Mehta,Nagpur,Notebook Pack,Stationery,1,250
+ORD00261,02/01/2025,  ROHAN KULKARNI ,Nagpur,laptop ,Electronics,5,45000
+ORD00574,2025-06-14,Diya Sharma,Nagpur,Study Table,Furniture,2,5200
+ORD01035,2025-02-05,Isha Joshi,Pune,Smartphone,Electronics,4,18000
+ORD00949,2025-02-13,Neha Sharma,Pune,Keyboard,Accessories,2,900
+ORD00599,27/09/2025,Neha Mehta,Nagpur,Smartphone,Electronics,3,
+ORD00139,09/04/2025,Aarav Patil,Pune,Notebook Pack,Stationery,5,250
+ORD00293,2025-06-30,  ADITYA DESHMUKH ,Pune,Headphones,Electronics,2,1500
+ORD00998,2025-09-28,Sneha Kulkarni,Mumbai,Backpack,Accessories,3,1200
+ORD00142,05-Mar-2025,Vivaan Patil,,Headphones,,1,1500
+ORD00589,29-Nov-2025,  ADITYA KULKARNI ,,Keyboard,Accessories,3,900
+ORD00542,19/02/2025,Rohan Deshmukh,Nashik,Pen Set,Stationery,3,150
+ORD00431,01/07/2025,Rohan Joshi,Nagpur,Backpack,Accessories,1,1200
+ORD00140,2025-08-12,Priya Joshi,Pune,Smartphone,Electronics,4,18000
+ORD00416,28-Apr-2025,Aditya Kulkarni,Nagpur,Headphones,Electronics,1,1500
+ORD00907,01-Jul-2025,Priya Deshmukh,Nashik,Smartphone,Electronics,2,18000
+ORD00225,2025-02-26,Diya Deshmukh,Nashik,Pen Set,Stationery,2,150
+ORD00372,27/10/2025,  NEHA PATIL ,Nashik,Mouse,Accessories,2,500
+ORD00275,2025-11-10,Neha Sharma,Pune,Pen Set,Stationery,2,150
+ORD00652,30/03/2025,Priya Mehta,Solapur,Study Table,Furniture,5,5200
+ORD00645,28/07/2025,Aditya Joshi,Mumbai,Headphones,Electronics,4,1500
+ORD00740,2025-08-17,Sneha Patil,Solapur,Mouse,Accessories,2,500
+ORD00618,21-Aug-2025,Isha Deshmukh,Solapur,Mouse,Accessories,4,500
+ORD00739,21-May-2025,Aditya Kulkarni,Nagpur,Headphones,Electronics,,1500
+ORD00614,31-Oct-2025,Aditya Deshmukh,Pune,Keyboard,Accessories,3,900
+ORD00728,2025-06-16,Priya Kulkarni,Solapur,Pen Set,Stationery,3,150
+ORD00718,2025-12-20,Vivaan Mehta,Nashik,Pen Set,Stationery,1,
+ORD00925,23/01/2025,Aditya Patil,Solapur,Office Chair,Furniture,1,6500
+ORD00611,2025-08-01,Aditya Joshi,Mumbai,Pen Set,Stationery,5,150
+ORD00621,25-Mar-2025,Aarav Kulkarni,Nashik,Notebook Pack,Stationery,3,250
+ORD00655,05/05/2025,Kabir Kulkarni,Pune,Smartphone,Electronics,3,18000
+ORD01128,18/02/2025,Neha Mehta,Nagpur,Backpack,Accessories,1,1200
+ORD00859,12/01/2025,Vivaan Mehta,Nashik,Headphones,,4,1500
+ORD00322,19/03/2025,Kabir Sharma,Nagpur,Pen Set,Stationery,,150
+ORD00603,01/01/2025,Isha Mehta,Pune,Mouse,Accessories,4,500
+ORD01097,2025-02-01,  AARAV MEHTA ,Solapur,Mouse,,1,500
+ORD00909,18-Nov-2025,Isha Deshmukh,Solapur,Notebook Pack,Stationery,5,250
+ORD00984,16-Nov-2025,Aditya Patil,Solapur,Study Table,Furniture,2,5200
+ORD00040,2025-07-10,Isha Joshi,Pune,Mouse,Accessories,1,500
+ORD00031,02/08/2025,Diya Joshi,Mumbai,Study Table,Furniture,1,5200
+ORD00243,01/05/2025,Priya Joshi,Pune,Pen Set,Stationery,1,150
+ORD00702,05-Dec-2025,Sneha Kulkarni,Mumbai,Backpack,Accessories,3,1200
+ORD00137,2025-09-29,Isha Joshi,Pune,Study Table,Furniture,5,5200
+ORD00311,15/07/2025,Sneha Mehta,Solapur,Mouse,Accessories,1,500
+ORD01038,2025-03-05,Isha Mehta,Pune,Pen Set,Stationery,1,150
+ORD01199,01-Sep-2025,Vivaan Patil,Nagpur,Office Chair,Furniture,5,6500
+ORD01098,2025-06-08,Neha Deshmukh,Nagpur,Notebook Pack,Stationery,5,250
+ORD00639,28/10/2025,Diya Joshi,Mumbai,Pen Set,Stationery,2,150
+ORD00004,2025-09-02,Isha Kulkarni,Nashik,Mouse,Accessories,5,500
+ORD00112,02-Feb-2025,Priya Sharma,Mumbai,Notebook Pack,Stationery,3,250
+ORD00678,2025-04-08,Neha Mehta,Nagpur,Backpack,Accessories,1,1200
+ORD01074,22/06/2025,Sneha Patil,Solapur,pen set ,Stationery,3,150
+ORD00454,17-Jan-2025,Sneha Mehta,Solapur,Pen Set,Stationery,5,150
+ORD00886,27-Sep-2025,  PRIYA MEHTA ,Solapur,Keyboard,Accessories,4,900
+ORD01020,15-Jun-2025,Vivaan Kulkarni,Solapur,Office Chair,Furniture,5,6500
+ORD00523,2025-03-12,Aditya Deshmukh,Pune,Headphones,Electronics,5,
+ORD00315,2025-02-13,Sneha Deshmukh,Pune,Pen Set,Stationery,2,150
+ORD00990,18-Mar-2025,Diya Sharma,Nagpur,Pen Set,Stationery,1,150
+ORD00320,2025-01-19,Isha Kulkarni,Nashik,Mouse,Accessories,4,500
+ORD00439,25-Dec-2025,Aditya Joshi,Mumbai,Study Table,Furniture,3,5200
+ORD00848,23/07/2025,Aditya Kulkarni,Nagpur,Notebook Pack,Stationery,5,250
+ORD00006,21-Oct-2025,Vivaan Joshi,Nashik,Mouse,Accessories,2,500
+ORD00101,26/09/2025,Diya Deshmukh,Nashik,Headphones,Electronics,4,1500
+ORD01104,10-Jul-2025,Neha Patil,Nashik,Mouse,Accessories,5,500
+ORD00549,2025-10-13,Diya Sharma,Nagpur,Pen Set,Stationery,4,150
+ORD00528,11/10/2025,Priya Deshmukh,Nashik,Notebook Pack,Stationery,2,250
+ORD00874,2025-11-05,Diya Deshmukh,Nashik,Pen Set,Stationery,3,150
+ORD01108,2025-02-12,Isha Sharma,Mumbai,Smartphone,Electronics,2,18000
+ORD00440,2025-05-16,Neha Joshi,Nashik,Mouse,Accessories,1,500
+ORD00987,28/02/2025,Neha Sharma,Pune,Study Table,Furniture,,5200
+ORD00228,04-Sep-2025,  ISHA MEHTA ,Pune,Notebook Pack,Stationery,5,250
+ORD00943,2025-08-30,Vivaan Kulkarni,Solapur,Mouse,Accessories,4,500
+ORD00567,12/01/2025,Priya Kulkarni,Solapur,Mouse,Accessories,5,500
+ORD01007,2025-12-02,Aditya Deshmukh,Pune,Keyboard,Accessories,5,900
+ORD00876,05/12/2025,Neha Patil,Nashik,Mouse,Accessories,3,500
+ORD00067,20-Aug-2025,Diya Joshi,Mumbai,Headphones,Electronics,1,1500
+ORD00068,2025-06-02,  PRIYA JOSHI ,Pune,Pen Set,Stationery,3,150
+ORD01002,2025-03-25,Sneha Deshmukh,Pune,Pen Set,Stationery,4,150
+ORD00212,31/01/2025,Aditya Deshmukh,Pune,Mouse,Accessories,4,500
+ORD00013,24/07/2025,Aarav Mehta,Solapur,Keyboard,Accessories,1,900
+ORD01084,08/02/2025,Neha Kulkarni,Pune,Notebook Pack,Stationery,1,250
+ORD00696,2025-12-05,Aarav Deshmukh,Nashik,Keyboard,Accessories,1,900
+ORD00300,07/11/2025,  DIYA PATIL ,Pune,Office Chair,Furniture,4,6500
+ORD00486,2025-01-19,Aditya Patil,Solapur,Pen Set,Stationery,3,150
+ORD00817,17/05/2025,Diya Kulkarni,Pune,Pen Set,Stationery,3,150
+ORD01117,2025-06-16,Isha Sharma,Mumbai,Pen Set,Stationery,2,150
+ORD00495,2025-08-17,Sneha Deshmukh,Pune,Notebook Pack,Stationery,5,250
+ORD01009,13/08/2025,Aditya Patil,Solapur,Backpack,Accessories,4,1200
+ORD01181,2025-10-06,Diya Deshmukh,Nashik,Headphones,Electronics,2,1500
+ORD00406,07/04/2025,  SNEHA JOSHI ,Nashik,Study Table,Furniture,2,5200
+ORD01075,09-Apr-2025,Vivaan Patil,Nagpur,Backpack,Accessories,1,1200
+ORD00733,15/09/2025,Vivaan Deshmukh,,Smartphone,Electronics,,18000
+ORD01163,2025-08-11,Neha Patil,Nashik,Headphones,Electronics,3,1500
+ORD00715,03-Jul-2025,Sneha Deshmukh,Pune,Headphones,Electronics,2,1500
+ORD00711,13-Jun-2025,Aditya Kulkarni,Nagpur,Keyboard,Accessories,2,900
+ORD01085,2025-04-11,  AARAV JOSHI ,Nagpur,Headphones,Electronics,1,1500
+ORD00274,17-Dec-2025,  SNEHA KULKARNI ,Mumbai,Headphones,Electronics,1,1500
+ORD00428,04-Dec-2025,Diya Patil,Pune,Office Chair,Furniture,1,6500
+ORD00363,2025-02-20,Neha Joshi,Nashik,Notebook Pack,Stationery,2,250
+ORD00238,2025-02-10,  ROHAN MEHTA ,Pune,Pen Set,Stationery,1,150
+ORD00480,25-Mar-2025,Kabir Patil,Nagpur,Notebook Pack,Stationery,1,250
+ORD00003,2025-02-17,Vivaan Kulkarni,Solapur,Backpack,,2,1200
+ORD00007,07-Sep-2025,Rohan Joshi,Nagpur,Headphones,Electronics,1,1500
+ORD01032,15-Jun-2025,Priya Mehta,Solapur,Headphones,Electronics,1,1500
+ORD00312,2025-02-15,Sneha Kulkarni,Mumbai,Pen Set,Stationery,3,150
+ORD01069,01/03/2025,Isha Patil,Nashik,Headphones,Electronics,5,1500
+ORD01141,10/09/2025,Aarav Joshi,Nagpur,Office Chair,Furniture,1,6500
+ORD00535,2025-08-23,Isha Sharma,Mumbai,Notebook Pack,Stationery,5,250
+ORD00819,25-Oct-2025,Aarav Joshi,Nagpur,Mouse,Accessories,4,500
+ORD01114,10/06/2025,Sneha Deshmukh,Pune,Pen Set,Stationery,1,150
+ORD00216,2025-05-24,Aarav Kulkarni,Nashik,Pen Set,Stationery,3,150
+ORD00533,2025-05-16,Diya Kulkarni,Pune,Headphones,Electronics,1,1500
+ORD00028,15-Mar-2025,Priya Patil,,Keyboard,Accessories,3,900
+ORD00863,14/03/2025,Rohan Mehta,Pune,pen set ,Stationery,5,150
+ORD00429,15-Jan-2025,Aditya Patil,Solapur,Notebook Pack,Stationery,3,250
+ORD00464,21-Dec-2025,Rohan Patil,Nagpur,Notebook Pack,Stationery,3,250
+ORD00843,2025-01-10,Neha Mehta,Nagpur,Keyboard,Accessories,3,900
+ORD00722,2025-01-22,Rohan Kulkarni,Nagpur,Office Chair,Furniture,5,6500
+ORD00524,07-Apr-2025,Neha Deshmukh,Nagpur,Pen Set,Stationery,1,150
+ORD00937,2025-05-16,Isha Sharma,Mumbai,Smartphone,Electronics,4,18000
+ORD01111,2025-04-27,Kabir Kulkarni,Pune,Mouse,Accessories,3,
+ORD00355,16/04/2025,Aditya Joshi,Mumbai,Keyboard,Accessories,3,900
+ORD01091,11/12/2025,Diya Joshi,Mumbai,Mouse,Accessories,2,500
+ORD00598,29/06/2025,Neha Sharma,Pune,Backpack,Accessories,4,1200
+ORD00257,2025-09-22,Aditya Kulkarni,Nagpur,Notebook Pack,Stationery,4,250
+ORD00292,2025-06-25,Aarav Patil,Pune,Pen Set,Stationery,4,150
+ORD00026,19-Sep-2025,Rohan Kulkarni,Nagpur,Mouse,Accessories,2,500
+ORD00337,10-Jun-2025,Vivaan Kulkarni,Solapur,Headphones,Electronics,1,1500
+ORD00550,2025-06-11,Neha Deshmukh,Nagpur,Pen Set,Stationery,3,150
+ORD00048,07-Jul-2025,Aditya Sharma,Solapur,Keyboard,Accessories,5,900
+ORD00319,25-Feb-2025,Kabir Joshi,Nagpur,Pen Set,Stationery,2,150
+ORD00107,04/08/2025,Priya Sharma,Mumbai,Headphones,Electronics,4,1500
+ORD00866,04/06/2025,Diya Joshi,Mumbai,Office Chair,Furniture,2,6500
+ORD00056,07-Mar-2025,Priya Joshi,Pune,Office Chair,Furniture,5,6500
+ORD00693,18/09/2025,Vivaan Patil,Nagpur,Pen Set,Stationery,2,150
+ORD00214,2025-05-29,Priya Deshmukh,Nashik,Headphones,Electronics,3,1500
+ORD00121,21/08/2025,Kabir Deshmukh,Mumbai,Headphones,Electronics,3,1500
+ORD00852,13/03/2025,Priya Sharma,Mumbai,Laptop,Electronics,3,45000
+ORD00479,2025-08-27,Diya Mehta,Solapur,Notebook Pack,Stationery,3,250
+ORD00995,06/10/2025,Vivaan Mehta,Nashik,Notebook Pack,Stationery,2,250
+ORD00073,2025-08-09,Priya Kulkarni,Solapur,Mouse,Accessories,2,500
+ORD00411,2025-01-17,Vivaan Joshi,Nashik,Mouse,Accessories,2,500
+ORD00650,2025-12-11,Isha Mehta,Pune,Notebook Pack,Stationery,2,250
+ORD00807,01/08/2025,Kabir Kulkarni,Pune,Office Chair,Furniture,4,6500
+ORD00546,2025-11-07,Aditya Patil,Solapur,Pen Set,Stationery,2,150
+ORD00433,2025-05-17,Neha Mehta,Nagpur,Office Chair,Furniture,2,6500
+ORD00491,03-Sep-2025,  PRIYA DESHMUKH ,Nashik,Pen Set,Stationery,,150
+ORD00968,17-Mar-2025,Isha Deshmukh,Solapur,Office Chair,Furniture,5,6500
+ORD00849,2025-07-18,Sneha Deshmukh,Pune,Study Table,Furniture,4,5200
+ORD00597,02-Jul-2025,Isha Joshi,Pune,Study Table,Furniture,5,5200
+ORD00781,18-Jun-2025,Rohan Kulkarni,Nagpur,Mouse,Accessories,2,500
+ORD00584,20/06/2025,Diya Deshmukh,Nashik,Headphones,Electronics,4,1500
+ORD00544,13-Jan-2025,Rohan Kulkarni,Nagpur,Headphones,Electronics,4,1500
+ORD00326,24/05/2025,Vivaan Mehta,Nashik,Pen Set,Stationery,2,150
+ORD00555,2025-04-01,Priya Mehta,Solapur,Notebook Pack,Stationery,4,250
+ORD01001,16/10/2025,Vivaan Deshmukh,Nashik,Smartphone,Electronics,2,18000
+ORD00317,14-Jul-2025,Isha Sharma,Mumbai,Headphones,Electronics,5,1500
+ORD00667,2025-07-13,Kabir Joshi,Nagpur,Office Chair,Furniture,1,6500
+ORD01197,28/04/2025,Kabir Joshi,Nagpur,pen set ,Stationery,,150
+ORD00571,31/03/2025,Priya Mehta,Solapur,Keyboard,Accessories,1,900
+ORD00737,15/05/2025,  NEHA JOSHI ,Nashik,Backpack,Accessories,2,1200
+ORD01064,01/05/2025,Aarav Deshmukh,Nashik,Keyboard,Accessories,5,900
+ORD01043,26-Jan-2025,Aarav Joshi,Nagpur,Smartphone,Electronics,5,18000
+ORD00591,11-Aug-2025,Vivaan Joshi,Nashik,Study Table,Furniture,1,5200
+ORD00061,11/09/2025,Neha Sharma,Pune,Office Chair,Furniture,1,6500
+ORD00434,2025-02-28,Aditya Deshmukh,Pune,Notebook Pack,Stationery,3,250
+ORD00778,2025-01-19,Neha Joshi,Nashik,backpack ,Accessories,5,1200
+ORD00093,2025-05-21,Priya Mehta,Solapur,Study Table,Furniture,2,5200
+ORD00931,16/04/2025,Priya Kulkarni,Solapur,notebook pack ,Stationery,1,250
+ORD00465,2025-06-16,Vivaan Kulkarni,Solapur,Mouse,Accessories,2,
+ORD00352,2025-11-04,Sneha Patil,Solapur,Pen Set,Stationery,4,150
+ORD01011,2025-08-07,Rohan Sharma,Nagpur,Mouse,Accessories,2,500
+ORD00281,2025-09-29,Vivaan Sharma,Nagpur,Laptop,Electronics,5,45000
+ORD00498,13-Jul-2025,Sneha Sharma,Nashik,Pen Set,Stationery,4,150
+ORD01003,2025-08-14,Priya Sharma,Mumbai,Laptop,Electronics,1,45000
+ORD00360,2025-05-23,Diya Patil,Pune,Pen Set,Stationery,1,150
+ORD00902,02/05/2025,Aarav Joshi,Nagpur,Keyboard,Accessories,3,900
+ORD00592,11/09/2025,Sneha Sharma,Nashik,Notebook Pack,Stationery,4,250
+ORD00911,27/08/2025,Vivaan Joshi,Nashik,Pen Set,Stationery,1,150
+ORD00775,27-Mar-2025,Priya Joshi,Pune,Office Chair,Furniture,3,6500
+ORD00482,2025-07-01,Isha Mehta,Pune,Backpack,Accessories,3,1200
+ORD00537,2025-03-31,Aarav Deshmukh,Nashik,Notebook Pack,Stationery,4,250
+ORD00782,2025-04-02,Priya Kulkarni,Solapur,mouse ,Accessories,1,500
+ORD00183,2025-11-28,Vivaan Sharma,,Office Chair,Furniture,5,6500
+ORD01048,03/09/2025,Aditya Kulkarni,Nagpur,Notebook Pack,Stationery,5,250
+ORD00904,2025-07-29,Aarav Mehta,Solapur,Headphones,Electronics,,1500
+ORD00111,06-Dec-2025,Diya Joshi,Mumbai,Headphones,Electronics,1,1500
+ORD00371,09-May-2025,Priya Kulkarni,Solapur,Notebook Pack,Stationery,5,250
+ORD00459,2025-03-11,Priya Mehta,Solapur,Keyboard,Accessories,5,900
+ORD00240,07/06/2025,Vivaan Patil,Nagpur,Notebook Pack,Stationery,5,250
+ORD01066,22/10/2025,Priya Mehta,Solapur,notebook pack ,Stationery,1,250
+ORD00679,04-Jun-2025,Isha Joshi,Pune,Pen Set,Stationery,3,150
+ORD00932,15-Dec-2025,Kabir Deshmukh,Mumbai,Pen Set,Stationery,4,150
+ORD00205,2025-01-18,Sneha Deshmukh,Pune,Keyboard,Accessories,4,900
+ORD00889,16-Nov-2025,Vivaan Mehta,Nashik,Headphones,Electronics,5,1500
+ORD00873,2025-09-24,Sneha Joshi,Nashik,Notebook Pack,Stationery,4,250
+ORD00262,02/08/2025,Isha Deshmukh,Solapur,Headphones,Electronics,5,
+ORD00539,2025-03-09,Diya Deshmukh,Nashik,Backpack,Accessories,2,1200
+ORD00714,03/07/2025,Priya Joshi,Pune,Mouse,Accessories,2,500
+ORD01194,24/03/2025,Rohan Kulkarni,Nagpur,Notebook Pack,Stationery,2,250
+ORD00340,12-Oct-2025,Diya Kulkarni,Pune,Pen Set,Stationery,,150
+ORD00719,2025-07-12,Neha Sharma,Pune,Headphones,Electronics,5,1500
+ORD00717,2025-04-04,Neha Kulkarni,Pune,Pen Set,Stationery,4,150
+ORD00837,2025-01-05,Sneha Sharma,Nashik,backpack ,Accessories,3,1200
+ORD00184,05-May-2025,Sneha Mehta,Solapur,Backpack,Accessories,3,1200
+ORD00138,2025-02-26,Vivaan Joshi,Nashik,Notebook Pack,Stationery,1,250
+ORD00115,2025-05-13,Priya Mehta,Solapur,Mouse,Accessories,1,500
+ORD01062,04-Aug-2025,  NEHA DESHMUKH ,Nagpur,Headphones,Electronics,4,1500
+ORD00880,26/01/2025,Aditya Patil,Solapur,Office Chair,Furniture,3,6500
+ORD00081,21-Jan-2025,Priya Patil,Nagpur,Headphones,Electronics,1,1500
+ORD00543,24/03/2025,Neha Sharma,Pune,Pen Set,Stationery,2,150
+ORD00858,01-Sep-2025,Kabir Joshi,Nagpur,Backpack,Accessories,4,1200
+ORD01189,17/01/2025,Rohan Kulkarni,Nagpur,Pen Set,Stationery,5,150
+ORD00030,2025-09-20,Vivaan Mehta,Nashik,Mouse,Accessories,4,500
+ORD00784,2025-09-11,Vivaan Kulkarni,Solapur,Pen Set,Stationery,2,150
+ORD00472,2025-01-24,Neha Sharma,Pune,Headphones,Electronics,3,1500
+ORD00983,2025-08-27,Diya Mehta,,notebook pack ,Stationery,4,250
+ORD00166,2025-05-14,Isha Patil,Nashik,Pen Set,Stationery,5,150
+ORD00249,02/01/2025,Vivaan Mehta,Nashik,pen set ,Stationery,4,150
+ORD00308,2025-04-01,Priya Sharma,Mumbai,Keyboard,Accessories,1,900
+ORD00910,12/09/2025,Isha Patil,Nashik,Notebook Pack,Stationery,3,250
+ORD01161,2025-12-17,  ISHA SHARMA ,Mumbai,notebook pack ,Stationery,5,250
+ORD00335,2025-07-05,Isha Mehta,Pune,Pen Set,Stationery,3,
+ORD00098,25/06/2025,  KABIR KULKARNI ,Pune,Mouse,Accessories,3,
+ORD00607,2025-05-31,Sneha Patil,Solapur,Notebook Pack,Stationery,2,
+ORD01067,2025-08-25,Rohan Mehta,Pune,backpack ,Accessories,3,1200
+ORD00869,2025-07-10,Aditya Mehta,Nagpur,Mouse,Accessories,3,500
+ORD01016,2025-11-27,Aarav Patil,Pune,Mouse,Accessories,4,500
+ORD00742,2025-08-03,Rohan Mehta,Pune,Pen Set,Stationery,3,150
+ORD00786,2025-10-06,Rohan Mehta,Pune,Pen Set,Stationery,1,150
+ORD01126,24/10/2025,Kabir Patil,Nagpur,Backpack,Accessories,2,1200
+ORD00303,2025-12-10,Aditya Patil,Solapur,headphones ,Electronics,5,1500
+ORD01010,25/02/2025,Diya Mehta,Solapur,Keyboard,Accessories,2,900
+ORD00389,15/11/2025,Neha Kulkarni,Pune,Headphones,Electronics,2,1500
+ORD00236,12-Sep-2025,Kabir Mehta,Nashik,Headphones,Electronics,2,1500
+ORD00877,2025-02-08,Isha Joshi,Pune,Keyboard,Accessories,5,900
+ORD00768,2025-05-18,Diya Kulkarni,Pune,Notebook Pack,Stationery,1,250
+ORD00306,2025-03-31,Diya Mehta,Solapur,Notebook Pack,Stationery,5,250
+ORD00833,30-Nov-2025,Neha Kulkarni,Pune,Pen Set,Stationery,5,150
+ORD00994,2025-10-02,Priya Kulkarni,Solapur,Keyboard,Accessories,5,900
+ORD00250,01-Mar-2025,Vivaan Kulkarni,Solapur,Notebook Pack,Stationery,5,250
+ORD00863,14/03/2025,Rohan Mehta,Pune,pen set ,Stationery,5,150
+ORD00072,13-Jul-2025,Sneha Joshi,Nashik,Study Table,Furniture,5,5200
+ORD00095,26/03/2025,Aditya Patil,Solapur,Mouse,Accessories,2,500
+ORD00590,2025-04-16,Rohan Joshi,Nagpur,Office Chair,Furniture,4,6500
+ORD00034,2025-08-03,Diya Deshmukh,Nashik,Headphones,Electronics,5,1500
+ORD00845,30-Sep-2025,Diya Patil,Pune,Backpack,Accessories,4,1200
+ORD00449,22/12/2025,Vivaan Patil,Nagpur,Smartphone,Electronics,4,18000
+ORD00446,10/07/2025,Neha Kulkarni,Pune,Keyboard,Accessories,1,900
+ORD00964,16/09/2025,Rohan Deshmukh,Nashik,Pen Set,Stationery,1,150
+ORD00631,30-Jun-2025,  KABIR DESHMUKH ,Mumbai,Keyboard,Accessories,3,900
+ORD00799,2025-11-25,Diya Kulkarni,Pune,Notebook Pack,Stationery,1,250
+ORD00078,29-Oct-2025,Diya Mehta,Solapur,Mouse,Accessories,1,500
+ORD00085,28/03/2025,Kabir Mehta,Nashik,Keyboard,Accessories,3,900
+ORD00583,18-Sep-2025,Neha Joshi,Nashik,Mouse,Accessories,2,500
+ORD00083,27-Apr-2025,Kabir Sharma,Nagpur,Backpack,Accessories,5,1200
+ORD00458,2025-01-24,Neha Mehta,Nagpur,Pen Set,Stationery,2,150
+ORD00797,25-Jan-2025,Diya Joshi,Mumbai,Pen Set,Stationery,1,150
+ORD00437,2025-11-17,Neha Kulkarni,Pune,mouse ,Accessories,1,500
+ORD00891,2025-09-09,  KABIR KULKARNI ,Pune,Backpack,Accessories,2,1200
+ORD00966,04/08/2025,Diya Deshmukh,Nashik,Notebook Pack,,3,250
+ORD00405,12/05/2025,Sneha Joshi,Nashik,Smartphone,Electronics,2,18000
+ORD01086,2025-08-22,Kabir Joshi,Nagpur,Study Table,Furniture,3,5200
+ORD00669,06-Feb-2025,Priya Joshi,Pune,Notebook Pack,Stationery,5,250
+ORD00890,12-Jan-2025,Isha Joshi,Pune,Mouse,Accessories,5,500
+ORD00105,20/10/2025,Diya Deshmukh,Nashik,Office Chair,Furniture,4,6500
+ORD00824,01/07/2025,Aditya Deshmukh,Pune,Smartphone,Electronics,4,18000
+ORD00651,2025-11-10,Neha Joshi,,Mouse,Accessories,5,500
+ORD00063,17/02/2025,Kabir Sharma,Nagpur,Headphones,Electronics,5,1500
+ORD00282,18-May-2025,Neha Mehta,Nagpur,Notebook Pack,Stationery,5,250
+ORD00712,2025-06-05,Kabir Kulkarni,Pune,Pen Set,Stationery,2,150
+ORD00239,2025-07-05,Diya Patil,Pune,Backpack,Accessories,2,1200
+ORD00224,2025-04-20,Aarav Sharma,Nagpur,Keyboard,Accessories,2,900
+ORD00146,13/09/2025,Isha Joshi,Pune,Study Table,Furniture,5,5200
+ORD01162,21-Dec-2025,Rohan Joshi,Nagpur,Pen Set,Stationery,4,150
+ORD00374,22/11/2025,Rohan Sharma,Nagpur,Headphones,Electronics,5,1500
+ORD00119,2025-05-18,Diya Joshi,Mumbai,Pen Set,Stationery,4,150
+ORD00870,18/03/2025,Aditya Patil,Solapur,Notebook Pack,Stationery,1,250
+ORD00251,03/04/2025,Rohan Mehta,Pune,Pen Set,Stationery,3,150
+ORD01200,2025-09-03,Rohan Patil,Nagpur,Study Table,Furniture,1,5200
+ORD00010,2025-07-27,Isha Patil,Nashik,Headphones,Electronics,1,1500
+ORD00450,15/11/2025,Neha Mehta,Nagpur,Study Table,Furniture,3,5200
+ORD00948,17/06/2025,Kabir Mehta,Nashik,Laptop,Electronics,2,45000
+ORD00390,2025-08-28,Vivaan Deshmukh,Nashik,Keyboard,Accessories,,900
+ORD00673,12/06/2025,Sneha Kulkarni,Mumbai,Office Chair,Furniture,1,6500
+ORD00977,2025-04-01,Sneha Sharma,Nashik,Pen Set,Stationery,4,150
+ORD00558,26/12/2025,Diya Kulkarni,Pune,Mouse,Accessories,4,500
+ORD00461,30/10/2025,Isha Joshi,Pune,Pen Set,Stationery,5,150
+ORD01147,24-Apr-2025,Vivaan Deshmukh,Nashik,Pen Set,Stationery,3,150
+ORD00145,12/12/2025,Rohan Joshi,Nagpur,Keyboard,Accessories,3,900
+ORD00502,15/09/2025,Kabir Sharma,Nagpur,Smartphone,Electronics,3,18000
+ORD01150,2025-11-28,Vivaan Sharma,Nagpur,Pen Set,Stationery,3,150
+ORD00540,18/10/2025,Diya Mehta,Solapur,Pen Set,Stationery,5,150
+ORD00178,30-Mar-2025,Rohan Deshmukh,Nashik,Pen Set,Stationery,4,150
+ORD00865,25-Mar-2025,Sneha Kulkarni,Mumbai,Pen Set,Stationery,3,150
+ORD01143,2025-12-09,Rohan Mehta,Pune,Pen Set,Stationery,1,150
+ORD00629,24-Feb-2025,Aditya Deshmukh,Pune,Headphones,Electronics,4,1500
+ORD00188,2025-06-13,Aditya Mehta,Nagpur,Keyboard,Accessories,3,900
+ORD00008,03-Jan-2025,Kabir Patil,Nagpur,Notebook Pack,Stationery,4,250
+ORD00853,2025-05-03,Kabir Deshmukh,Mumbai,Headphones,Electronics,3,1500
+ORD00915,2025-11-20,Rohan Sharma,Nagpur,Smartphone,Electronics,4,18000
+ORD00358,2025-05-03,Aarav Joshi,Nagpur,Notebook Pack,Stationery,5,250
+ORD00330,05-Nov-2025,Neha Mehta,Nagpur,Smartphone,Electronics,3,18000
+ORD00760,07/06/2025,Isha Kulkarni,Nashik,Office Chair,Furniture,5,6500
+ORD00900,19/02/2025,Sneha Patil,Solapur,Mouse,Accessories,5,500
+ORD00259,15-Feb-2025,Rohan Joshi,Nagpur,Headphones,Electronics,4,1500
+ORD00942,2025-04-28,Vivaan Patil,Nagpur,Notebook Pack,Stationery,5,250
+ORD00967,14/05/2025,Vivaan Deshmukh,Nashik,Notebook Pack,Stationery,3,250
+ORD00985,2025-02-06,Priya Joshi,Pune,study table ,Furniture,1,5200
+ORD01107,10-Oct-2025,Kabir Deshmukh,Mumbai,Mouse,Accessories,1,500
+ORD00899,03-Mar-2025,Vivaan Sharma,Nagpur,Notebook Pack,Stationery,4,250
+ORD00526,11/04/2025,Neha Kulkarni,Pune,pen set ,Stationery,2,150
+ORD00882,2025-06-22,Vivaan Mehta,Nashik,Office Chair,Furniture,3,6500
+ORD00708,13-Jan-2025,Diya Joshi,Mumbai,Notebook Pack,Stationery,4,250
+ORD00812,2025-08-05,Sneha Mehta,Solapur,Keyboard,Accessories,4,900
+ORD01184,27/01/2025,Diya Kulkarni,Pune,Notebook Pack,,4,250
+ORD00441,2025-10-18,Kabir Deshmukh,Mumbai,Pen Set,Stationery,2,150
+ORD00532,02/02/2025,Priya Deshmukh,Nashik,Mouse,Accessories,4,500
+ORD00227,10-Jun-2025,Aditya Joshi,Mumbai,Backpack,Accessories,5,1200
+ORD00229,2025-10-15,Rohan Deshmukh,Nashik,Headphones,Electronics,3,1500
+ORD01081,2025-12-17,Neha Joshi,Nashik,Office Chair,Furniture,4,6500
+ORD00213,22/10/2025,Vivaan Sharma,Nagpur,Pen Set,Stationery,2,150
+ORD00080,26/02/2025,Isha Deshmukh,Solapur,Headphones,Electronics,1,1500
+ORD00149,12/04/2025,Neha Joshi,Nashik,Keyboard,Accessories,3,900
+ORD00637,31-Mar-2025,Aditya Mehta,Nagpur,Smartphone,Electronics,2,18000
+ORD00763,05-Mar-2025,Rohan Deshmukh,Nashik,Notebook Pack,Stationery,3,250
+ORD00635,2025-10-11,Aditya Sharma,Solapur,Notebook Pack,Stationery,,250
+ORD00134,2025-10-20,Aditya Deshmukh,Pune,Pen Set,Stationery,4,150
+ORD00846,25-May-2025,Sneha Sharma,Nashik,Smartphone,Electronics,1,
+ORD00409,14-Feb-2025,Vivaan Patil,Nagpur,Pen Set,Stationery,4,150
+ORD00724,30/08/2025,Aarav Deshmukh,Nashik,Headphones,Electronics,5,1500
+ORD00508,10-Jun-2025,Aarav Patil,Pune,Keyboard,Accessories,2,900
+ORD01093,23/01/2025,Neha Sharma,,Laptop,Electronics,3,45000
+ORD00505,2025-05-12,  SNEHA JOSHI ,Nashik,Headphones,Electronics,3,1500
+ORD01137,2025-01-03,Vivaan Joshi,Nashik,Office Chair,Furniture,2,6500
+ORD00348,2025-08-11,Neha Kulkarni,Pune,Mouse,Accessories,5,500
+ORD00387,2025-02-20,Kabir Kulkarni,Pune,Notebook Pack,Stationery,3,250
+ORD00001,29/09/2025,Neha Sharma,Pune,Pen Set,Stationery,2,150
+ORD00361,26/02/2025,  NEHA JOSHI ,Nashik,Mouse,Accessories,4,500
+ORD01177,16/08/2025,Isha Patil,Nashik,Backpack,Accessories,4,1200
+ORD00476,03/02/2025,Diya Patil,Pune,Keyboard,Accessories,3,900
+ORD00840,05-Mar-2025,Vivaan Joshi,Nashik,Mouse,Accessories,2,500
+ORD00814,04-May-2025,Rohan Mehta,,Mouse,Accessories,5,500
+ORD00173,24-May-2025,Kabir Joshi,Nagpur,smartphone ,Electronics,4,
+ORD00451,2025-06-07,  DIYA JOSHI ,Mumbai,Smartphone,Electronics,3,18000
+ORD00126,17-Nov-2025,Aarav Joshi,Nagpur,Keyboard,Accessories,5,900
+ORD00732,11-Mar-2025,Sneha Patil,Solapur,Pen Set,Stationery,2,150
+ORD00531,17-Mar-2025,Rohan Patil,Nagpur,Backpack,Accessories,5,1200
+ORD00091,12-Oct-2025,Aditya Patil,Solapur,Headphones,Electronics,3,1500
+ORD00892,2025-10-24,Priya Sharma,Mumbai,Notebook Pack,Stationery,3,250
+ORD00182,08/10/2025,Isha Sharma,Mumbai,Pen Set,Stationery,3,150
+ORD00709,08/08/2025,Kabir Patil,Nagpur,Pen Set,Stationery,1,150
+ORD00415,26/05/2025,Kabir Patil,Nagpur,Office Chair,Furniture,1,6500
+ORD00252,2025-08-09,  NEHA DESHMUKH ,Nagpur,pen set ,Stationery,2,150
+ORD00070,14/10/2025,  ADITYA JOSHI ,Mumbai,Laptop,Electronics,1,45000
+ORD00132,19-Jan-2025,Diya Kulkarni,Pune,Study Table,,5,5200
+ORD00301,19-Apr-2025,Priya Joshi,Pune,Mouse,Accessories,3,500
+ORD01174,07/11/2025,Rohan Joshi,,Pen Set,Stationery,3,150
+ORD00327,2025-09-23,Vivaan Patil,,Backpack,Accessories,4,1200
+ORD00443,09/07/2025,Neha Joshi,Nashik,Backpack,Accessories,4,1200
+ORD00500,24/06/2025,Priya Mehta,Solapur,headphones ,Electronics,2,1500
+ORD00716,26/07/2025,Aditya Patil,Solapur,Mouse,Accessories,5,500
+ORD01023,31/01/2025,Rohan Kulkarni,Nagpur,Mouse,Accessories,2,500
+ORD00496,2025-04-10,Priya Sharma,Mumbai,Headphones,Electronics,5,1500
+ORD01159,20-Sep-2025,Neha Deshmukh,Nagpur,Office Chair,Furniture,3,6500
+ORD00339,08-Jan-2025,Sneha Patil,Solapur,Mouse,Accessories,1,500
+ORD00422,2025-04-28,Sneha Deshmukh,Pune,Mouse,Accessories,2,500
+ORD00165,26-Feb-2025,Priya Patil,Nagpur,Study Table,Furniture,1,5200
+ORD00029,2025-03-06,Isha Joshi,Pune,Pen Set,Stationery,4,150
+ORD00517,2025-12-30,Priya Deshmukh,Nashik,Pen Set,Stationery,5,150
+ORD00194,10-Jun-2025,Kabir Patil,Nagpur,Office Chair,Furniture,4,6500
+ORD00683,23-Dec-2025,Neha Patil,Nashik,headphones ,Electronics,2,1500
+ORD00842,13/12/2025,Priya Kulkarni,Solapur,Keyboard,Accessories,4,900
+ORD00170,01/03/2025,Vivaan Deshmukh,Nashik,Headphones,Electronics,5,1500
+ORD00765,2025-05-28,Aarav Sharma,Nagpur,Smartphone,Electronics,2,18000
+ORD00653,05/04/2025,Diya Sharma,Nagpur,Notebook Pack,Stationery,5,250
+ORD00174,08-Jun-2025,Aarav Joshi,Nagpur,Backpack,Accessories,1,1200
+ORD00519,10/08/2025,Kabir Sharma,Nagpur,Pen Set,Stationery,2,150
+ORD00997,30/04/2025,  ISHA DESHMUKH ,Solapur,Keyboard,Accessories,2,900
+ORD00757,02-Jan-2025,Kabir Mehta,Nashik,Notebook Pack,Stationery,5,250
+ORD00492,05/06/2025,Isha Mehta,Pune,Notebook Pack,Stationery,3,250
+ORD00074,05-Jun-2025,Neha Sharma,Pune,Notebook Pack,Stationery,5,250
+ORD01042,15/02/2025,Kabir Patil,Nagpur,Headphones,Electronics,2,1500
+ORD00588,23/04/2025,Rohan Patil,Nagpur,Keyboard,Accessories,4,900
+ORD00658,2025-06-12,Aarav Joshi,Nagpur,pen set ,Stationery,,150
+ORD00235,10-Feb-2025,Kabir Kulkarni,Pune,Mouse,Accessories,1,500
+ORD00215,31-Dec-2025,Diya Mehta,Solapur,Notebook Pack,Stationery,3,250
+ORD00163,25-Apr-2025,Priya Sharma,Mumbai,Notebook Pack,Stationery,1,250
+ORD00133,2025-03-29,Neha Kulkarni,Pune,Pen Set,Stationery,1,150
+ORD00839,2025-07-12,Diya Joshi,Mumbai,Mouse,Accessories,5,500
+ORD00844,12/01/2025,Kabir Deshmukh,Mumbai,Study Table,Furniture,4,5200
+ORD01019,05-Oct-2025,Kabir Sharma,Nagpur,Mouse,Accessories,2,500
+ORD00186,2025-08-19,Aditya Sharma,Solapur,Headphones,,2,1500
+ORD00042,22/07/2025,Sneha Patil,Solapur,Headphones,Electronics,4,1500
+ORD00109,20-Jun-2025,Vivaan Deshmukh,Nashik,Backpack,Accessories,4,1200
+ORD00922,2025-12-27,Rohan Sharma,Nagpur,Pen Set,Stationery,3,150
+ORD00569,13-Nov-2025,Isha Sharma,Mumbai,Notebook Pack,Stationery,,250
+ORD00954,16-Feb-2025,Priya Patil,Nagpur,Headphones,Electronics,5,1500
+ORD01054,16/04/2025,Isha Deshmukh,Solapur,Headphones,Electronics,1,1500
+ORD01198,2025-04-12,Rohan Joshi,Nagpur,Backpack,Accessories,5,1200
+ORD00484,24-Jun-2025,Isha Patil,Nashik,Mouse,Accessories,1,500
+ORD00469,17-Mar-2025,  KABIR KULKARNI ,Pune,Pen Set,Stationery,2,150
+ORD00025,2025-04-08,Vivaan Kulkarni,Solapur,Pen Set,Stationery,4,150
+ORD01100,06/11/2025,Aarav Mehta,Solapur,Backpack,Accessories,2,1200
+ORD00731,10-May-2025,Sneha Sharma,Nashik,Backpack,Accessories,3,1200
+ORD00813,30-Oct-2025,Kabir Mehta,Nashik,Office Chair,Furniture,3,6500
+ORD01190,2025-11-19,  PRIYA JOSHI ,Pune,Pen Set,Stationery,3,150
+ORD00367,2025-08-27,Priya Mehta,Solapur,Pen Set,Stationery,5,150
+ORD00912,26/04/2025,Isha Mehta,Pune,Smartphone,Electronics,5,18000
+ORD01094,27-Jan-2025,Sneha Sharma,Nashik,Pen Set,Stationery,5,150
+ORD00384,18-Mar-2025,Aditya Sharma,Solapur,Notebook Pack,Stationery,1,250
+ORD00455,2025-02-12,Neha Patil,Nashik,Smartphone,Electronics,5,18000
+ORD00265,18-Apr-2025,Diya Sharma,,Notebook Pack,Stationery,5,250
+ORD00821,2025-12-17,Neha Patil,Nashik,Mouse,Accessories,1,500
+ORD00233,31-Mar-2025,Aarav Kulkarni,Nashik,Smartphone,Electronics,3,18000
+ORD00445,14/08/2025,Priya Mehta,Solapur,Smartphone,Electronics,3,18000
+ORD00396,10/07/2025,Diya Sharma,Nagpur,Mouse,Accessories,3,500
+ORD01082,17/09/2025,  ADITYA MEHTA ,Nagpur,Notebook Pack,Stationery,5,250
+ORD00177,2025-08-03,Neha Mehta,Nagpur,Backpack,Accessories,1,1200
+ORD00019,09-Jan-2025,Sneha Joshi,Nashik,Headphones,Electronics,4,1500
+ORD01092,31/12/2025,Kabir Deshmukh,Mumbai,Notebook Pack,Stationery,1,250
+ORD00761,30/12/2025,Aditya Sharma,Solapur,Smartphone,Electronics,2,18000
+ORD00901,2025-01-01,Kabir Mehta,Nashik,Keyboard,Accessories,3,900
+ORD00596,19-Jul-2025,Vivaan Kulkarni,Solapur,Notebook Pack,Stationery,3,250
+ORD00062,2025-10-21,Kabir Kulkarni,Pune,Notebook Pack,Stationery,4,250
+ORD00273,25/05/2025,Aditya Kulkarni,Nagpur,Notebook Pack,Stationery,1,250
+ORD01169,15/09/2025,Aditya Sharma,Solapur,Notebook Pack,Stationery,2,250
+ORD00279,08-Feb-2025,Vivaan Joshi,Nashik,Pen Set,Stationery,5,
+ORD01133,01-Feb-2025,Aditya Deshmukh,Pune,Pen Set,Stationery,5,150
+ORD00695,06/03/2025,Priya Deshmukh,Nashik,Study Table,Furniture,1,5200
+ORD00369,2025-12-23,Diya Sharma,Nagpur,Mouse,Accessories,3,500
+ORD00962,2025-09-03,Diya Kulkarni,Pune,Backpack,Accessories,1,1200
+ORD00888,2025-05-20,Sneha Mehta,Solapur,Pen Set,Stationery,5,150
+ORD00933,19-Jun-2025,  AARAV KULKARNI ,,Keyboard,Accessories,5,900
+ORD00905,05-Mar-2025,Isha Joshi,Pune,notebook pack ,Stationery,2,250
+ORD00835,2025-09-10,Isha Patil,Nashik,Laptop,Electronics,5,45000
+ORD00548,14/08/2025,Aarav Mehta,Solapur,Notebook Pack,Stationery,1,250
+ORD01005,07/10/2025,Aditya Deshmukh,Pune,Mouse,Accessories,4,500
+ORD00689,25-Nov-2025,Aarav Joshi,Nagpur,Mouse,,1,500
+ORD00045,2025-03-26,Neha Deshmukh,Nagpur,Smartphone,Electronics,3,18000
+ORD00457,27-Jul-2025,Kabir Deshmukh,Mumbai,Mouse,Accessories,3,500
+ORD00394,2025-06-02,Rohan Mehta,Pune,Notebook Pack,Stationery,5,250
+ORD00676,2025-06-25,Aarav Patil,Pune,pen set ,Stationery,3,150
+ORD00989,25-Jul-2025,Kabir Deshmukh,Mumbai,Backpack,Accessories,4,1200
+ORD00729,03-Dec-2025,Priya Deshmukh,Nashik,Smartphone,Electronics,1,18000
+ORD00420,01-May-2025,Priya Deshmukh,Nashik,Backpack,Accessories,3,1200
+ORD00376,2025-01-25,Rohan Deshmukh,Nashik,Smartphone,Electronics,1,18000
+ORD00413,2025-03-04,Neha Sharma,Pune,Pen Set,Stationery,3,150
+ORD00075,2025-06-15,Rohan Deshmukh,Nashik,Keyboard,Accessories,2,900
+ORD01165,10-Feb-2025,Kabir Joshi,Nagpur,Mouse,Accessories,3,500
+ORD00936,23/08/2025,Sneha Kulkarni,Mumbai,Study Table,Furniture,2,5200
+ORD00501,23-Apr-2025,  ROHAN JOSHI ,Nagpur,Headphones,,3,
+ORD00868,01/07/2025,Isha Mehta,Pune,Pen Set,Stationery,4,150
+ORD00617,2025-07-19,Aditya Joshi,Mumbai,Office Chair,Furniture,3,6500
+ORD00115,2025-05-13,Priya Mehta,Solapur,Mouse,Accessories,1,500
+ORD00418,30-May-2025,Aditya Deshmukh,,Mouse,Accessories,4,500
+ORD00602,2025-03-08,Isha Mehta,Pune,Keyboard,Accessories,1,900
+ORD00605,26-Feb-2025,Neha Deshmukh,Nagpur,Pen Set,Stationery,1,150
+ORD00090,20/10/2025,Sneha Sharma,Nashik,Notebook Pack,Stationery,4,250
+ORD00894,2025-08-23,Isha Kulkarni,Nashik,Pen Set,Stationery,2,150
+ORD01192,22-Mar-2025,Neha Mehta,Nagpur,Pen Set,Stationery,1,150
+ORD00754,2025-04-17,Rohan Deshmukh,Nashik,Pen Set,Stationery,4,150
+ORD00499,16-Sep-2025,  DIYA DESHMUKH ,,Headphones,Electronics,2,1500
+ORD00951,2025-03-01,Diya Sharma,Nagpur,Headphones,Electronics,3,1500
+ORD00953,09/01/2025,Vivaan Patil,Nagpur,Pen Set,Stationery,1,150
+ORD01195,13-Aug-2025,Isha Sharma,Mumbai,Pen Set,Stationery,4,150
+ORD00012,07/10/2025,Aarav Deshmukh,,Study Table,Furniture,3,5200
+ORD00397,04/09/2025,Aditya Joshi,Mumbai,Smartphone,Electronics,1,18000
+ORD00815,2025-09-22,Aarav Joshi,Nagpur,Backpack,Accessories,2,1200
+ORD00556,10/07/2025,Rohan Kulkarni,Nagpur,Headphones,Electronics,4,1500
+ORD00043,13-Apr-2025,Diya Sharma,Nagpur,Notebook Pack,Stationery,4,250
+ORD00168,15-Sep-2025,Diya Joshi,Mumbai,Mouse,Accessories,4,500
+ORD00417,13/11/2025,Priya Mehta,Solapur,Office Chair,Furniture,2,6500
+ORD00577,26-Nov-2025,Diya Deshmukh,Nashik,Pen Set,Stationery,2,150
+ORD00268,22-Jul-2025,Diya Mehta,Solapur,Mouse,Accessories,4,500
+ORD00875,2025-10-25,Rohan Joshi,Nagpur,Notebook Pack,Stationery,3,250
+ORD00427,20-Jan-2025,Neha Mehta,Nagpur,Pen Set,,2,150
+ORD00691,2025-09-30,  ADITYA DESHMUKH ,Pune,Headphones,Electronics,5,1500
+ORD00545,13/10/2025,Vivaan Joshi,Nashik,Keyboard,Accessories,5,900
+ORD01166,07-Jun-2025,Neha Mehta,Nagpur,Headphones,Electronics,1,1500
+ORD00675,15/06/2025,  AARAV DESHMUKH ,Nashik,Pen Set,Stationery,2,150
+ORD00690,30-Jun-2025,Isha Kulkarni,Nashik,Headphones,Electronics,2,1500
+ORD00504,2025-06-13,Rohan Patil,Nagpur,Notebook Pack,Stationery,2,250
+ORD00610,15-Apr-2025,  PRIYA SHARMA ,Mumbai,Keyboard,Accessories,2,900
+ORD00160,2025-11-02,Isha Sharma,Mumbai,Backpack,Accessories,1,1200
+ORD00959,2025-05-19,Vivaan Deshmukh,Nashik,Study Table,Furniture,5,5200
+ORD00258,2025-04-26,Kabir Sharma,Nagpur,Pen Set,Stationery,3,150
+ORD00919,2025-03-21,Sneha Patil,Solapur,Notebook Pack,Stationery,4,250
+ORD00336,25-Aug-2025,Diya Mehta,Solapur,Mouse,Accessories,3,500
+ORD00016,13/04/2025,Kabir Kulkarni,,Keyboard,Accessories,4,900
+ORD00978,20-Dec-2025,Aditya Kulkarni,Nagpur,Headphones,Electronics,3,1500
+ORD00325,17-Feb-2025,Priya Mehta,Solapur,Headphones,Electronics,4,1500
+ORD00769,2025-06-06,Priya Joshi,,Notebook Pack,Stationery,5,250
+ORD00608,2025-11-27,Rohan Joshi,Nagpur,Backpack,Accessories,4,1200
+ORD01095,19/07/2025,Isha Sharma,Mumbai,Study Table,Furniture,2,5200
+ORD00856,30/11/2025,Priya Sharma,Mumbai,Smartphone,Electronics,,18000
+ORD01106,2025-09-03,Vivaan Kulkarni,Solapur,Notebook Pack,Stationery,3,250
+ORD00223,28/09/2025,Neha Mehta,Nagpur,Office Chair,Furniture,4,6500
+ORD00180,22-Jan-2025,Aditya Patil,Solapur,Mouse,Accessories,3,500
+ORD00100,2025-07-14,Isha Kulkarni,Nashik,Study Table,Furniture,2,5200
+ORD00758,2025-10-04,Sneha Patil,Solapur,Backpack,Accessories,,1200
+ORD00522,2025-05-28,Priya Kulkarni,Solapur,Pen Set,Stationery,4,150
+ORD00762,2025-03-07,Aarav Patil,Pune,Mouse,,2,500
+ORD00023,13/05/2025,Aditya Patil,Solapur,Smartphone,Electronics,1,18000
+ORD00357,11/11/2025,Rohan Mehta,Pune,Headphones,Electronics,1,1500
+ORD00734,27/08/2025,Diya Patil,Pune,Mouse,Accessories,4,500
+ORD01033,17/07/2025,Rohan Deshmukh,Nashik,Headphones,Electronics,4,1500
+ORD01154,01-Jul-2025,Aditya Sharma,Solapur,office chair ,Furniture,1,6500
+ORD00612,12-Jul-2025,Diya Patil,Pune,Study Table,Furniture,5,5200
+ORD01059,2025-12-05,Isha Sharma,Mumbai,Mouse,Accessories,1,500
+ORD00341,01-Sep-2025,Neha Patil,Nashik,Headphones,Electronics,2,1500
+ORD00432,15-Oct-2025,Isha Deshmukh,Solapur,Mouse,Accessories,5,500
+ORD00847,28/08/2025,  VIVAAN KULKARNI ,Solapur,Pen Set,Stationery,1,150
+ORD00218,2025-03-15,Sneha Kulkarni,Mumbai,Laptop,Electronics,3,45000
+ORD00204,12/11/2025,Aarav Patil,Pune,Notebook Pack,Stationery,5,250
+ORD01073,07/05/2025,Rohan Mehta,Pune,Notebook Pack,Stationery,5,250
+ORD01000,10/11/2025,Kabir Joshi,Nagpur,Study Table,Furniture,2,5200
+ORD00094,2025-02-21,Aarav Kulkarni,Nashik,Backpack,Accessories,3,1200
+ORD00865,25-Mar-2025,Sneha Kulkarni,Mumbai,Pen Set,Stationery,3,150
+ORD00069,07/12/2025,Diya Deshmukh,Nashik,Notebook Pack,Stationery,3,250
+ORD00971,2025-12-27,Diya Kulkarni,Pune,Keyboard,Accessories,5,900
+ORD00285,2025-12-08,Isha Deshmukh,Solapur,Backpack,Accessories,1,1200
+ORD00697,09/02/2025,Neha Joshi,Nashik,Keyboard,Accessories,2,900
+ORD00086,2025-06-01,Neha Joshi,Nashik,Smartphone,Electronics,2,18000
+ORD00435,2025-07-15,Rohan Patil,Nagpur,Pen Set,Stationery,5,
+ORD00862,2025-10-10,Sneha Patil,Solapur,Keyboard,Accessories,3,900
+ORD00154,26/07/2025,  SNEHA KULKARNI ,Mumbai,Notebook Pack,Stationery,,250
+ORD00076,30-Sep-2025,Neha Mehta,Nagpur,Notebook Pack,Stationery,1,250
+ORD01190,2025-11-19,  PRIYA JOSHI ,Pune,Pen Set,Stationery,3,150
+ORD00790,11/03/2025,Sneha Mehta,Solapur,Headphones,Electronics,3,1500
+ORD00581,2025-07-31,Priya Joshi,Pune,Notebook Pack,Stationery,4,250
+ORD00447,2025-03-10,Isha Deshmukh,Solapur,Mouse,Accessories,1,500
+ORD00704,2025-11-05,Priya Joshi,Pune,Pen Set,Stationery,3,150
+ORD00189,2025-01-03,Isha Kulkarni,Nashik,Keyboard,Accessories,4,900
+ORD00272,29-May-2025,Vivaan Sharma,Nagpur,Headphones,Electronics,5,1500
+ORD00237,2025-05-24,Vivaan Mehta,Nashik,Mouse,Accessories,1,500
+ORD00488,28-Oct-2025,Kabir Patil,Nagpur,Study Table,Furniture,4,5200
+ORD00626,12/06/2025,Rohan Sharma,Nagpur,Mouse,Accessories,1,500
+ORD00560,2025-05-31,Isha Mehta,Pune,Pen Set,Stationery,2,150
+ORD00118,08/12/2025,Neha Joshi,Nashik,notebook pack ,Stationery,3,250
+ORD00638,2025-06-16,Isha Deshmukh,Solapur,mouse ,Accessories,1,500
+ORD01119,15-Mar-2025,Isha Sharma,Mumbai,Notebook Pack,Stationery,3,250
+ORD00802,2025-04-28,Vivaan Deshmukh,Nashik,Notebook Pack,Stationery,5,250
+ORD00751,03-Jun-2025,Vivaan Mehta,Nashik,Headphones,Electronics,2,1500
+ORD00513,30/01/2025,Priya Kulkarni,Solapur,Laptop,Electronics,3,45000
+ORD00634,2025-06-10,Sneha Sharma,Nashik,Study Table,Furniture,4,5200
+ORD00850,2025-11-10,Kabir Patil,Nagpur,Headphones,Electronics,5,1500
+ORD01056,22/05/2025,  PRIYA KULKARNI ,Solapur,Office Chair,Furniture,1,6500
+ORD00926,31/03/2025,Rohan Deshmukh,Nashik,Mouse,Accessories,4,500
+ORD00127,2025-02-08,Aarav Joshi,Nagpur,Pen Set,Stationery,,150
+ORD00791,06-Aug-2025,Aditya Patil,Solapur,Notebook Pack,Stationery,4,250
+ORD00830,24-Mar-2025,Aarav Sharma,Nagpur,office chair ,Furniture,2,6500
+ORD00117,2025-05-20,Priya Joshi,Pune,Notebook Pack,Stationery,3,250
+ORD00474,15-Mar-2025,Priya Mehta,Solapur,Notebook Pack,Stationery,4,250
+ORD00741,2025-07-14,Aditya Mehta,Nagpur,Notebook Pack,Stationery,2,250
+ORD01051,09-Dec-2025,Aditya Sharma,Solapur,Keyboard,Accessories,3,900
+ORD00058,21/12/2025,Sneha Sharma,Nashik,Backpack,Accessories,1,1200
+ORD00604,2025-09-25,Isha Joshi,Pune,Smartphone,Electronics,3,18000
+ORD00787,01-Oct-2025,Sneha Joshi,Nashik,Smartphone,Electronics,3,18000
+ORD00831,01-Mar-2025,Sneha Kulkarni,Mumbai,office chair ,Furniture,2,6500
+ORD00120,2025-12-14,  KABIR JOSHI ,,Headphones,Electronics,5,1500
+ORD00657,2025-11-05,Aarav Sharma,Nagpur,Backpack,Accessories,5,1200
+ORD00979,04/04/2025,Diya Patil,Pune,Office Chair,Furniture,2,6500
+ORD00999,25/04/2025,Diya Deshmukh,Nashik,Headphones,Electronics,2,1500
+ORD00106,2025-10-18,Neha Mehta,Nagpur,Pen Set,Stationery,2,150
+ORD00636,07/02/2025,Aarav Joshi,Nagpur,Backpack,Accessories,4,1200
+ORD00370,05/06/2025,Diya Deshmukh,Nashik,Smartphone,Electronics,4,18000
+ORD00269,2025-09-22,Isha Sharma,Mumbai,Office Chair,Furniture,4,6500
+ORD00656,03/10/2025,Priya Kulkarni,Solapur,Keyboard,Accessories,2,900
+ORD00820,20-Oct-2025,Kabir Patil,Nagpur,Headphones,Electronics,4,1500
+ORD00823,21-Jul-2025,Neha Mehta,Nagpur,Keyboard,Accessories,5,900
+ORD00047,26/04/2025,Neha Kulkarni,Pune,Pen Set,Stationery,2,150
+ORD00350,28-Jun-2025,Priya Patil,Nagpur,Study Table,Furniture,2,5200
+ORD00774,09/01/2025,  SNEHA PATIL ,,Smartphone,Electronics,5,18000
+ORD00196,25/09/2025,Kabir Sharma,Nagpur,Notebook Pack,Stationery,2,250
+ORD00103,04/02/2025,Aditya Joshi,Mumbai,Notebook Pack,Stationery,1,250
+ORD00005,13-Sep-2025,Aditya Sharma,Solapur,Mouse,Accessories,5,500
+ORD00620,10-Mar-2025,Vivaan Sharma,Nagpur,Pen Set,Stationery,3,150
+ORD00572,2025-12-16,Sneha Joshi,Nashik,Notebook Pack,Stationery,4,250
+ORD00053,17-May-2025,Vivaan Patil,Nagpur,Headphones,Electronics,4,1500
+ORD00264,10/04/2025,Diya Deshmukh,Nashik,Smartphone,Electronics,3,18000
+ORD01135,26-Dec-2025,Neha Patil,Nashik,Keyboard,,1,900
+ORD00444,2025-03-01,Isha Deshmukh,Solapur,Notebook Pack,Stationery,2,250
+ORD01037,2025-10-11,  AARAV DESHMUKH ,Nashik,Mouse,Accessories,2,500
+ORD00783,15/11/2025,Kabir Patil,Nagpur,Study Table,Furniture,1,5200
+ORD00838,09-Jun-2025,Aarav Patil,Pune,mouse ,Accessories,2,500
+ORD00920,16/07/2025,Priya Patil,Nagpur,pen set ,Stationery,2,150
+ORD00692,2025-12-08,Neha Patil,Nashik,Study Table,Furniture,4,5200
+ORD00305,2025-03-07,Aditya Sharma,Solapur,Mouse,Accessories,3,500
+ORD00342,2025-02-20,Priya Kulkarni,Solapur,Keyboard,Accessories,4,900
+ORD00941,2025-05-19,Aditya Sharma,Solapur,Mouse,Accessories,5,500
+ORD00314,17-Mar-2025,Neha Kulkarni,Pune,Keyboard,Accessories,1,
+ORD00150,12-Aug-2025,Priya Mehta,Solapur,Study Table,Furniture,3,5200
+ORD00125,13/10/2025,Priya Joshi,Pune,Headphones,Electronics,5,1500
+ORD01104,10-Jul-2025,Neha Patil,Nashik,Mouse,Accessories,5,500
+ORD00575,2025-11-21,  AARAV SHARMA ,Nagpur,Notebook Pack,Stationery,2,250
+ORD00698,2025-01-12,Kabir Sharma,Nagpur,Keyboard,Accessories,1,900
+ORD00665,06/01/2025,Vivaan Patil,Nagpur,Keyboard,Accessories,3,900
+ORD00051,2025-11-22,Kabir Joshi,Nagpur,Pen Set,Stationery,3,150
+ORD00934,26-Sep-2025,Isha Sharma,Mumbai,Keyboard,Accessories,3,900
+ORD00727,27-Feb-2025,Vivaan Deshmukh,Nashik,Headphones,Electronics,5,1500
+ORD00800,2025-09-10,Aarav Kulkarni,Nashik,Study Table,Furniture,4,5200
+ORD00834,19/08/2025,Rohan Kulkarni,Nagpur,Study Table,Furniture,4,5200
+ORD00354,16/06/2025,Aditya Sharma,Solapur,Keyboard,Accessories,4,900
+ORD01196,11/09/2025,Isha Deshmukh,Solapur,Mouse,Accessories,1,500
+ORD00143,24/12/2025,Sneha Deshmukh,Pune,Backpack,Accessories,4,1200
+ORD00471,28/03/2025,Aarav Joshi,Nagpur,smartphone ,Electronics,1,18000
+ORD01004,2025-08-20,Isha Deshmukh,Solapur,Mouse,Accessories,5,
+ORD00654,24-Feb-2025,Isha Joshi,Pune,smartphone ,Electronics,4,18000
+ORD00400,23/06/2025,  KABIR SHARMA ,Nagpur,Pen Set,Stationery,1,150
+ORD00974,2025-11-16,Aditya Joshi,Mumbai,Headphones,Electronics,4,1500
+ORD00993,2025-08-04,Aditya Kulkarni,Nagpur,Headphones,Electronics,1,1500
+ORD00321,16/08/2025,  ADITYA KULKARNI ,Nagpur,Notebook Pack,Stationery,4,250
+ORD00020,18-Jun-2025,Aditya Mehta,Nagpur,Headphones,Electronics,3,
+ORD00685,06/09/2025,Priya Patil,Nagpur,Headphones,Electronics,4,1500
+ORD00036,09/01/2025,Rohan Mehta,Pune,Pen Set,Stationery,3,150
+ORD00825,13-Dec-2025,Priya Deshmukh,Nashik,Notebook Pack,Stationery,2,250
+ORD00903,2025-03-08,Priya Mehta,Solapur,Backpack,Accessories,4,1200
+ORD00506,24-May-2025,Sneha Joshi,Nashik,Keyboard,Accessories,,900
+ORD00828,2025-06-03,Aditya Deshmukh,Pune,Headphones,Electronics,1,1500
+ORD01113,11/09/2025,Isha Mehta,Pune,Study Table,Furniture,1,5200
+ORD00408,09/02/2025,Priya Kulkarni,Solapur,Headphones,Electronics,4,1500
+ORD00818,2025-03-27,Neha Mehta,Nagpur,Headphones,Electronics,2,1500
+ORD00867,16-Apr-2025,Aarav Kulkarni,Nashik,Keyboard,Accessories,1,900
+ORD00538,2025-02-05,Neha Deshmukh,Nagpur,Backpack,Accessories,2,1200
+ORD00759,09-Jun-2025,Kabir Deshmukh,Mumbai,Mouse,Accessories,3,500
+ORD01112,06-Aug-2025,Kabir Kulkarni,Pune,Mouse,Accessories,2,500
+ORD00969,01-Sep-2025,Neha Sharma,Pune,Backpack,Accessories,2,1200
+ORD00039,22-Jun-2025,Isha Joshi,Pune,Keyboard,Accessories,2,900
+ORD00176,2025-03-26,Aditya Sharma,Solapur,Keyboard,Accessories,3,900
+ORD00246,04-Jan-2025,Aarav Mehta,Solapur,Headphones,,1,1500
+ORD00811,2025-11-15,Neha Deshmukh,Nagpur,notebook pack ,Stationery,1,250
+ORD00169,04-Jan-2025,Sneha Joshi,Nashik,Headphones,Electronics,3,1500
+ORD01034,2025-12-11,Priya Sharma,Mumbai,Mouse,Accessories,5,500
+ORD00785,2025-02-24,Vivaan Joshi,Nashik,Laptop,Electronics,1,45000
+ORD01074,22/06/2025,Sneha Patil,Solapur,pen set ,Stationery,3,150
+ORD00490,19/08/2025,Priya Deshmukh,,Mouse,,4,500
+ORD00155,2025-08-27,Isha Mehta,Pune,Mouse,Accessories,4,500
+ORD00639,28/10/2025,Diya Joshi,Mumbai,Pen Set,Stationery,2,150
+ORD00663,13-Apr-2025,Rohan Deshmukh,Nashik,Smartphone,Electronics,4,18000
+ORD00854,27/05/2025,Aarav Mehta,Solapur,Notebook Pack,Stationery,5,250
+ORD00288,2025-12-15,Aarav Sharma,Nagpur,Keyboard,Accessories,1,900
+ORD00626,12/06/2025,Rohan Sharma,Nagpur,Mouse,Accessories,1,500
+ORD01170,2025-08-05,Priya Patil,Nagpur,Headphones,Electronics,2,1500
+ORD00686,07/04/2025,Sneha Deshmukh,Pune,Mouse,Accessories,2,500
+ORD01144,17/10/2025,Aarav Deshmukh,Nashik,Backpack,Accessories,4,1200
+ORD00947,06-Dec-2025,Rohan Mehta,Pune,smartphone ,Electronics,4,18000
+ORD00570,20/03/2025,Rohan Mehta,Pune,Backpack,Accessories,4,1200
+ORD01187,12/10/2025,Priya Joshi,Pune,keyboard ,Accessories,5,900
+ORD00735,04-Feb-2025,Vivaan Joshi,Nashik,Pen Set,Stationery,4,150
+ORD00793,22-Jul-2025,Isha Sharma,Mumbai,Keyboard,Accessories,2,900
+ORD00018,2025-05-29,Vivaan Patil,Nagpur,notebook pack ,Stationery,1,250
+ORD00128,26-Aug-2025,Diya Joshi,Mumbai,Headphones,Electronics,5,1500
+ORD00323,22/08/2025,Rohan Mehta,Pune,Laptop,Electronics,5,45000
+ORD00256,07-May-2025,Priya Joshi,Pune,Laptop,Electronics,1,45000
+ORD01188,30/04/2025,Aarav Kulkarni,Nashik,Notebook Pack,Stationery,1,250
+ORD00928,15/11/2025,Rohan Patil,Nagpur,Notebook Pack,Stationery,1,250
+ORD01019,05-Oct-2025,Kabir Sharma,Nagpur,Mouse,Accessories,2,500
+ORD00191,24/06/2025,Kabir Deshmukh,Mumbai,notebook pack ,Stationery,5,250
+ORD00116,23/02/2025,Neha Kulkarni,Pune,Pen Set,Stationery,3,150
+ORD00825,13-Dec-2025,Priya Deshmukh,Nashik,Notebook Pack,Stationery,2,250
+ORD00965,28/02/2025,Kabir Deshmukh,Mumbai,notebook pack ,Stationery,1,250
+ORD00607,2025-05-31,Sneha Patil,Solapur,Notebook Pack,Stationery,2,
+ORD00181,2025-05-04,Kabir Deshmukh,Mumbai,Pen Set,Stationery,3,150
+ORD00302,2025-10-05,Diya Patil,Pune,Notebook Pack,Stationery,2,250
+ORD00497,26/02/2025,Kabir Patil,Nagpur,Headphones,Electronics,,1500
+ORD00349,08-Nov-2025,Kabir Joshi,Nagpur,Mouse,Accessories,3,500
+ORD01076,21-Oct-2025,  ROHAN DESHMUKH ,Nashik,Headphones,Electronics,2,1500
+ORD00037,2025-10-13,Vivaan Deshmukh,Nashik,Smartphone,Electronics,,18000
+ORD00745,17/06/2025,Kabir Patil,Nagpur,Headphones,Electronics,,1500
+ORD00791,06-Aug-2025,Aditya Patil,Solapur,Notebook Pack,Stationery,4,250
+ORD01031,01-Mar-2025,Aditya Kulkarni,Nagpur,Mouse,Accessories,2,500
+ORD00518,25-Apr-2025,Diya Kulkarni,Pune,Mouse,Accessories,2,500
+ORD00373,2025-10-01,Rohan Joshi,Nagpur,Notebook Pack,Stationery,3,250
+ORD00046,16/05/2025,Isha Joshi,Pune,Notebook Pack,Stationery,5,250
+ORD00477,2025-12-12,Aditya Sharma,Solapur,Mouse,Accessories,4,500
+ORD00158,20-Nov-2025,Isha Kulkarni,Nashik,Pen Set,Stationery,3,150
+ORD01088,20/09/2025,Aditya Sharma,Solapur,office chair ,Furniture,3,6500
+ORD00172,28/12/2025,Kabir Patil,Nagpur,Headphones,,3,1500
+ORD00017,23-Jul-2025,Diya Sharma,Nagpur,Notebook Pack,Stationery,4,250
+ORD00512,28/11/2025,Kabir Sharma,Nagpur,Notebook Pack,Stationery,3,250
+ORD00049,2025-03-02,Diya Deshmukh,Nashik,Smartphone,Electronics,3,18000
+ORD00192,21/09/2025,Isha Patil,Nashik,Pen Set,Stationery,4,150
+ORD00547,19/01/2025,Isha Sharma,Mumbai,pen set ,Stationery,2,150
+ORD00516,2025-03-24,Priya Patil,Nagpur,Notebook Pack,Stationery,5,250
+ORD00659,12-Feb-2025,Diya Mehta,Solapur,pen set ,Stationery,3,150
+ORD01049,2025-09-05,Vivaan Deshmukh,Nashik,Smartphone,Electronics,5,18000
+ORD00829,26/03/2025,Priya Patil,Nagpur,Pen Set,Stationery,1,150
+ORD01044,2025-04-24,Vivaan Kulkarni,Solapur,Pen Set,Stationery,5,150
+ORD00481,08-Dec-2025,Priya Patil,Nagpur,Headphones,Electronics,1,1500
+ORD00960,22/01/2025,Isha Mehta,Pune,Pen Set,Stationery,3,
+ORD01172,24/03/2025,Vivaan Joshi,Nashik,Mouse,Accessories,3,500
+ORD00284,2025-08-01,Isha Deshmukh,Solapur,Mouse,Accessories,4,500
+ORD01070,14-Apr-2025,Rohan Joshi,Nagpur,Mouse,Accessories,2,500
+ORD00798,14-Mar-2025,Aarav Mehta,Solapur,Notebook Pack,Stationery,1,250
+ORD01151,2025-06-11,Rohan Mehta,Pune,Notebook Pack,Stationery,5,250
+ORD00226,24/07/2025,Aarav Kulkarni,Nashik,notebook pack ,Stationery,4,250
+ORD00027,2025-02-05,Aarav Deshmukh,Nashik,Pen Set,Stationery,3,150
+ORD00283,25/05/2025,Aditya Sharma,Solapur,Mouse,Accessories,4,500
+ORD01193,22/02/2025,Isha Patil,Nashik,Keyboard,Accessories,1,900
+ORD00438,2025-10-24,Sneha Mehta,Solapur,Backpack,Accessories,3,1200
+ORD00278,24-Sep-2025,Aditya Kulkarni,Nagpur,Notebook Pack,Stationery,3,250
+ORD00365,2025-10-31,Priya Patil,Nagpur,Headphones,Electronics,3,1500
+ORD00230,2025-02-07,Sneha Sharma,,Notebook Pack,Stationery,5,250
+ORD00038,2025-06-29,Aditya Deshmukh,Pune,Pen Set,Stationery,3,150
+ORD00670,2025-01-09,Sneha Sharma,Nashik,Study Table,Furniture,4,5200
+ORD00750,20-Mar-2025,Priya Patil,Nagpur,Pen Set,Stationery,4,150
+ORD01047,2025-01-28,Isha Joshi,Pune,Study Table,Furniture,5,5200
+ORD00375,2025-02-05,Neha Patil,Nashik,Headphones,Electronics,3,1500
+ORD00470,08-Jul-2025,Sneha Mehta,Solapur,Pen Set,Stationery,5,150
+ORD00883,22-Jun-2025,Diya Sharma,Nagpur,Notebook Pack,Stationery,4,250
+ORD01164,07/10/2025,Kabir Patil,Nagpur,Backpack,Accessories,5,1200
+ORD00964,16/09/2025,Rohan Deshmukh,Nashik,Pen Set,Stationery,1,150
+ORD00688,2025-11-08,Diya Patil,Pune,Office Chair,Furniture,2,6500
+ORD00033,01-May-2025,Diya Mehta,Solapur,headphones ,Electronics,1,1500
+ORD00640,2025-12-06,Aditya Patil,Solapur,Laptop,Electronics,5,45000
+ORD01079,04/05/2025,Kabir Joshi,Nagpur,Keyboard,Accessories,1,900
+ORD00195,2025-12-20,Vivaan Sharma,Nagpur,Pen Set,Stationery,2,150
+ORD01148,13/06/2025,Isha Patil,Nashik,Office Chair,Furniture,3,6500
+ORD01156,25-Oct-2025,Isha Deshmukh,Solapur,Notebook Pack,Stationery,4,250
+ORD00896,24/03/2025,Neha Kulkarni,Pune,Backpack,Accessories,5,1200
+ORD00504,2025-06-13,Rohan Patil,Nagpur,Notebook Pack,Stationery,2,250
+ORD00916,10/05/2025,  ADITYA PATIL ,Solapur,Study Table,Furniture,3,5200
+ORD01041,2025-01-01,Sneha Joshi,Nashik,Office Chair,Furniture,2,6500
+ORD00568,19/01/2025,Kabir Deshmukh,Mumbai,Notebook Pack,Stationery,2,250
+ORD01186,2025-10-20,Kabir Mehta,Nashik,Mouse,Accessories,3,500
+ORD00801,30-Oct-2025,Aarav Kulkarni,Nashik,Notebook Pack,Stationery,3,250
+ORD00580,28/01/2025,Aarav Mehta,Solapur,Headphones,Electronics,5,1500
+ORD00161,27-Jan-2025,Aarav Kulkarni,Nashik,Pen Set,Stationery,1,150
+ORD01180,2025-06-26,Aarav Patil,Pune,Pen Set,Stationery,2,150
+ORD00681,2025-11-10,Priya Sharma,Mumbai,Mouse,Accessories,2,500
+ORD00957,2025-08-16,Kabir Deshmukh,Mumbai,Mouse,Accessories,2,500
+ORD00822,04/12/2025,Neha Kulkarni,Pune,Pen Set,Stationery,3,150
+ORD01058,03-Dec-2025,Sneha Patil,Solapur,Pen Set,Stationery,4,150
+ORD00878,25/05/2025,Aditya Mehta,Nagpur,Mouse,Accessories,2,500
+ORD00914,2025-12-28,Kabir Patil,Nagpur,Headphones,Electronics,4,1500
+ORD00153,2025-06-23,Vivaan Deshmukh,Nashik,Keyboard,Accessories,3,900
+ORD01139,2025-11-17,Diya Patil,Pune,Mouse,Accessories,4,500
+ORD00510,2025-07-01,Sneha Kulkarni,Mumbai,Study Table,Furniture,5,5200
+ORD00830,24-Mar-2025,Aarav Sharma,Nagpur,office chair ,Furniture,2,6500
+ORD00104,08-Dec-2025,Isha Sharma,Mumbai,Headphones,Electronics,5,1500
+ORD00587,09-Nov-2025,Aditya Joshi,Mumbai,Smartphone,Electronics,4,18000
+ORD01102,2025-03-30,Aarav Deshmukh,Nashik,Mouse,Accessories,2,500
+ORD00054,06-Apr-2025,Sneha Deshmukh,Pune,Pen Set,Stationery,2,150
+ORD00152,2025-04-26,Aditya Patil,Solapur,Smartphone,Electronics,3,18000
+ORD00404,2025-02-19,  AARAV DESHMUKH ,Nashik,Pen Set,Stationery,2,150
+ORD00208,2025-11-23,Aditya Mehta,Nagpur,Notebook Pack,Stationery,2,250
+ORD01178,03-Jul-2025,Aditya Patil,Solapur,Pen Set,Stationery,1,150
+ORD00009,15/09/2025,Vivaan Deshmukh,Nashik,Notebook Pack,Stationery,3,250
+ORD01015,2025-10-25,Aarav Deshmukh,Nashik,Notebook Pack,Stationery,5,250
+ORD00453,15/09/2025,Rohan Patil,Nagpur,Keyboard,Accessories,5,900
+ORD00254,08/08/2025,Diya Patil,Pune,Keyboard,Accessories,3,900
+ORD00897,05/01/2025,Vivaan Patil,Nagpur,Office Chair,Furniture,3,6500
+ORD01090,2025-07-01,Neha Kulkarni,,Backpack,Accessories,1,1200
+ORD00881,2025-08-13,Sneha Patil,Solapur,Mouse,Accessories,2,500
+ORD01176,19/10/2025,Aarav Joshi,Nagpur,Backpack,Accessories,5,1200
+ORD00624,21-Jan-2025,Aarav Patil,Pune,Office Chair,Furniture,1,6500
+ORD00346,23/12/2025,  PRIYA SHARMA ,Mumbai,Mouse,Accessories,4,500
+ORD01071,24-Nov-2025,Aditya Kulkarni,Nagpur,Office Chair,Furniture,5,6500
+ORD00263,2025-11-18,Aarav Mehta,,Backpack,Accessories,4,1200
+ORD00151,30-May-2025,Diya Kulkarni,,Keyboard,Accessories,3,900
+ORD00473,30/11/2025,Sneha Kulkarni,Mumbai,Backpack,Accessories,4,1200
+ORD00641,14-Dec-2025,Isha Sharma,Mumbai,Laptop,Electronics,4,45000
+ORD00226,24/07/2025,Aarav Kulkarni,Nashik,notebook pack ,Stationery,4,250
+ORD01173,2025-06-25,Vivaan Sharma,Nagpur,Pen Set,Stationery,1,150
+ORD00551,2025-09-29,Neha Mehta,Nagpur,Notebook Pack,Stationery,4,250
+ORD00929,11/01/2025,Vivaan Joshi,Nashik,Office Chair,Furniture,2,6500
+ORD00489,2025-06-06,Neha Patil,Nashik,Study Table,Furniture,5,5200
+ORD01123,2025-01-28,Kabir Kulkarni,Pune,Headphones,Electronics,4,1500
+ORD00147,24-Feb-2025,Diya Kulkarni,Pune,Backpack,Accessories,3,1200
+ORD00403,17/03/2025,Vivaan Patil,Nagpur,Mouse,Accessories,1,500
+ORD00955,14/08/2025,Isha Deshmukh,Solapur,Study Table,Furniture,5,5200
+ORD01168,2025-01-07,Neha Deshmukh,Nagpur,Backpack,Accessories,1,1200
+ORD00660,2025-02-21,Rohan Deshmukh,Nashik,Headphones,Electronics,4,1500
+ORD00464,21-Dec-2025,Rohan Patil,Nagpur,Notebook Pack,Stationery,3,250
+ORD00187,11/03/2025,  SNEHA PATIL ,Solapur,Laptop,Electronics,5,45000
+ORD00609,07-Nov-2025,Vivaan Mehta,Nashik,Pen Set,Stationery,2,150
+ORD00144,21/08/2025,Rohan Kulkarni,Nagpur,Office Chair,Furniture,1,6500
+ORD00752,14-Sep-2025,Priya Patil,Nagpur,Headphones,Electronics,1,1500
+ORD00982,06/12/2025,Rohan Kulkarni,Nagpur,Backpack,Accessories,5,1200
+ORD00198,28-Jun-2025,Neha Kulkarni,Pune,pen set ,Stationery,3,150
+ORD00884,05/05/2025,Aarav Kulkarni,Nashik,Notebook Pack,Stationery,5,250
+ORD00280,2025-10-19,Kabir Kulkarni,Pune,Headphones,Electronics,2,1500
+ORD00294,2025-04-18,Diya Joshi,Mumbai,Notebook Pack,Stationery,5,250
+ORD00157,12-May-2025,Isha Sharma,Mumbai,Backpack,Accessories,4,1200
+ORD00401,20/03/2025,Sneha Joshi,Nashik,Office Chair,Furniture,1,6500
+ORD00123,29-Oct-2025,Priya Sharma,Mumbai,Keyboard,Accessories,3,900
+ORD00203,04/09/2025,  NEHA SHARMA ,Pune,Notebook Pack,Stationery,4,250
+ORD00836,2025-08-02,Neha Patil,Nashik,Notebook Pack,Stationery,2,250
+ORD00247,10/02/2025,  DIYA KULKARNI ,Pune,Study Table,Furniture,2,5200
+ORD01183,27-Oct-2025,Diya Joshi,Mumbai,Keyboard,Accessories,4,900
+ORD01171,21/11/2025,Sneha Joshi,Nashik,Office Chair,Furniture,5,6500
+ORD00385,2025-02-01,Priya Kulkarni,Solapur,Headphones,Electronics,1,1500
+ORD00855,27-Aug-2025,Priya Deshmukh,Nashik,Headphones,Electronics,2,1500
+ORD00220,17/12/2025,Kabir Mehta,Nashik,Notebook Pack,Stationery,3,250
+ORD00642,2025-12-21,Priya Patil,Nagpur,Pen Set,Stationery,5,150
+ORD00002,16-May-2025,Neha Patil,Nashik,Backpack,Accessories,1,1200
+ORD00113,10-Oct-2025,Neha Sharma,Pune,Notebook Pack,Stationery,2,250
+ORD00699,19-May-2025,Neha Patil,Nashik,Mouse,Accessories,2,500
+ORD00952,2025-05-01,Sneha Patil,Solapur,office chair ,Furniture,2,6500
+ORD01121,2025-02-20,Kabir Deshmukh,Mumbai,notebook pack ,Stationery,5,250
+ORD00442,2025-04-21,Priya Patil,Nagpur,Pen Set,Stationery,1,150
+ORD00664,17-May-2025,Sneha Patil,Solapur,Notebook Pack,Stationery,1,250
+ORD01138,10-Mar-2025,Priya Kulkarni,Solapur,Smartphone,Electronics,2,18000
+ORD00318,26/10/2025,Diya Joshi,Mumbai,Notebook Pack,Stationery,3,250
+ORD00649,05-Mar-2025,Neha Deshmukh,Nagpur,Keyboard,Accessories,,900
+ORD00710,11-Apr-2025,Priya Kulkarni,Solapur,mouse ,Accessories,1,500
+ORD00973,2025-04-29,Diya Sharma,Nagpur,notebook pack ,Stationery,5,250
+ORD00628,07/03/2025,Isha Joshi,Pune,Pen Set,Stationery,3,150
+ORD00633,09/05/2025,Diya Patil,Pune,Notebook Pack,Stationery,1,250
+ORD00340,12-Oct-2025,Diya Kulkarni,Pune,Pen Set,Stationery,,150
+ORD01149,21-Jul-2025,Sneha Deshmukh,Pune,Mouse,Accessories,5,500
+ORD00796,09-Feb-2025,Sneha Joshi,Nashik,Keyboard,Accessories,3,900
+ORD00646,2025-01-28,Priya Patil,Nagpur,Notebook Pack,Stationery,,250
+ORD01013,2025-05-30,Neha Patil,Nashik,Headphones,Electronics,4,1500
+ORD00557,17-Dec-2025,Vivaan Kulkarni,Solapur,Notebook Pack,Stationery,5,250
+ORD00682,2025-11-09,Vivaan Patil,Nagpur,Mouse,Accessories,3,500
+ORD00578,2025-03-03,Kabir Sharma,Nagpur,Keyboard,Accessories,1,900
+ORD01110,2025-06-25,Neha Joshi,Nashik,Notebook Pack,Stationery,4,250
+ORD00525,05/09/2025,Rohan Mehta,Pune,Notebook Pack,Stationery,2,250
+ORD01060,23-Jan-2025,Rohan Joshi,Nagpur,Headphones,Electronics,1,1500
+ORD00541,2025-04-08,Aditya Joshi,Mumbai,Keyboard,Accessories,2,900
+ORD00749,2025-11-14,Isha Sharma,Mumbai,Smartphone,Electronics,3,18000
+ORD01152,2025-07-25,Neha Patil,Nashik,Notebook Pack,Stationery,4,250
+ORD00485,05-Aug-2025,Priya Joshi,Pune,Keyboard,Accessories,4,900
+ORD00096,2025-04-30,Priya Joshi,Pune,Mouse,Accessories,4,500
+ORD01021,2025-11-16,Sneha Mehta,Solapur,Pen Set,Stationery,5,150
+ORD00564,30/10/2025,Neha Joshi,Nashik,laptop ,Electronics,2,45000
+ORD00743,29/11/2025,Diya Sharma,Nagpur,Notebook Pack,Stationery,1,250
+ORD00864,26-Nov-2025,Neha Patil,Nashik,Pen Set,Stationery,5,150
+ORD00892,2025-10-24,Priya Sharma,Mumbai,Notebook Pack,Stationery,3,250
+ORD01039,2025-10-29,Rohan Deshmukh,Nashik,Study Table,Furniture,4,5200
+ORD00207,05-Sep-2025,Rohan Kulkarni,Nagpur,Laptop,Electronics,3,45000
+ORD00393,08/08/2025,Neha Sharma,Pune,Backpack,Accessories,2,1200
+ORD00795,02-Jun-2025,Vivaan Mehta,Nashik,Backpack,Accessories,3,1200
+ORD00871,19-Sep-2025,  PRIYA PATIL ,Nagpur,Notebook Pack,Stationery,3,250
+ORD00398,19-Mar-2025,Aarav Patil,Pune,Pen Set,Stationery,4,150
+ORD00767,29-Jul-2025,Diya Sharma,Nagpur,Backpack,Accessories,3,1200
+ORD01142,13/01/2025,Aarav Sharma,Nagpur,Pen Set,Stationery,4,150
+ORD01029,2025-06-14,Aarav Patil,Pune,Study Table,Furniture,1,5200
+ORD00643,2025-07-20,Diya Mehta,Solapur,Smartphone,Electronics,5,18000
+ORD00613,07/12/2025,Vivaan Patil,Nagpur,headphones ,Electronics,3,1500
+ORD00961,15/09/2025,Aditya Patil,Solapur,Headphones,Electronics,3,1500
+ORD00726,03/08/2025,Diya Sharma,Nagpur,Notebook Pack,Stationery,3,250
+ORD00684,12/01/2025,Diya Mehta,Solapur,Mouse,Accessories,2,500
+ORD00099,2025-11-06,Neha Kulkarni,,Notebook Pack,Stationery,5,250
+ORD00805,15/03/2025,Aarav Patil,Pune,Backpack,Accessories,3,1200
+ORD00407,21-Nov-2025,Kabir Patil,Nagpur,Pen Set,Stationery,1,150
+ORD00503,2025-10-13,Rohan Joshi,Nagpur,Notebook Pack,Stationery,5,250
+ORD01072,20-Apr-2025,Priya Mehta,Solapur,Headphones,Electronics,3,1500
+ORD01057,26/02/2025,Isha Kulkarni,Nashik,Pen Set,Stationery,4,150
+ORD00930,2025-08-06,Priya Kulkarni,Solapur,mouse ,Accessories,5,500
+ORD00780,02/06/2025,Kabir Sharma,,Mouse,Accessories,3,500
+ORD00201,2025-12-04,Rohan Kulkarni,Nagpur,Notebook Pack,Stationery,1,250
+ORD00135,12/09/2025,Kabir Joshi,Nagpur,Pen Set,Stationery,1,150
+ORD01052,05-Mar-2025,Kabir Sharma,Nagpur,Smartphone,Electronics,1,18000
+ORD00041,29/10/2025,Sneha Kulkarni,Mumbai,Pen Set,Stationery,1,150
+ORD01018,2025-02-11,Rohan Sharma,Nagpur,Notebook Pack,Stationery,4,250
+ORD00231,2025-07-07,Priya Deshmukh,Nashik,Mouse,Accessories,1,500
+ORD00379,2025-02-23,Aarav Sharma,Nagpur,Pen Set,Stationery,5,150
+ORD00289,03/10/2025,Vivaan Deshmukh,Nashik,Pen Set,Stationery,2,150
+ORD00419,05-Dec-2025,Sneha Deshmukh,Pune,Pen Set,Stationery,2,150
+ORD00392,17/09/2025,Sneha Deshmukh,Pune,Laptop,Electronics,1,45000
+ORD00593,2025-01-28,Aditya Patil,Solapur,Mouse,Accessories,3,500
+ORD01087,02/02/2025,Aarav Joshi,Nagpur,Mouse,Accessories,2,500
+ORD00648,2025-12-20,Neha Sharma,Pune,Notebook Pack,Stationery,2,250
+ORD01153,04-Sep-2025,Rohan Sharma,Nagpur,Notebook Pack,Stationery,2,250
+ORD00521,13/03/2025,Rohan Sharma,Nagpur,Smartphone,Electronics,5,
+ORD00065,30/08/2025,Isha Patil,Nashik,Pen Set,Stationery,2,150
+ORD00015,08-Nov-2025,Neha Mehta,Nagpur,Keyboard,Accessories,1,900
+ORD01065,2025-10-05,Aarav Joshi,Nagpur,Notebook Pack,Stationery,1,250
+ORD00493,26/09/2025,Aarav Joshi,Nagpur,Backpack,Accessories,2,1200
+ORD00380,2025-07-16,Isha Kulkarni,Nashik,Notebook Pack,Stationery,1,250
+ORD00188,2025-06-13,Aditya Mehta,Nagpur,Keyboard,Accessories,3,900
+ORD00764,02-Dec-2025,Aditya Patil,Solapur,Smartphone,Electronics,1,18000
+ORD00217,2025-02-19,Sneha Joshi,Nashik,Mouse,Accessories,1,500
+ORD00792,2025-11-22,Vivaan Deshmukh,Nashik,Notebook Pack,Stationery,2,250
+ORD01077,2025-07-26,Rohan Deshmukh,Nashik,Smartphone,Electronics,1,18000
+ORD00879,29/06/2025,Diya Deshmukh,Nashik,Notebook Pack,Stationery,5,250
+ORD00338,01-Sep-2025,Sneha Sharma,Nashik,Notebook Pack,Stationery,4,250
+ORD00720,2025-08-02,Sneha Patil,Solapur,Keyboard,Accessories,5,900
+ORD00296,14/12/2025,Sneha Kulkarni,Mumbai,Smartphone,Electronics,1,18000
+ORD01017,2025-08-11,Aarav Mehta,Solapur,Keyboard,Accessories,2,900
+ORD00456,2025-02-26,  NEHA JOSHI ,Nashik,Backpack,Accessories,5,1200
+ORD00816,19/01/2025,  SNEHA SHARMA ,Nashik,Headphones,Electronics,1,1500
+ORD00270,25-Dec-2025,Priya Sharma,Mumbai,Mouse,Accessories,3,500
+ORD00996,2025-09-16,Kabir Deshmukh,Mumbai,pen set ,Stationery,1,150
+ORD00202,17/05/2025,Aarav Kulkarni,Nashik,Smartphone,Electronics,1,18000
+ORD00162,13/04/2025,Aarav Deshmukh,Nashik,Mouse,Accessories,1,500
+ORD00730,06/12/2025,Isha Mehta,Pune,Pen Set,Stationery,2,150
+ORD00402,06-Sep-2025,Sneha Patil,Solapur,Keyboard,Accessories,1,900
+ORD00703,2025-04-25,Neha Sharma,Pune,Notebook Pack,Stationery,4,250
+ORD01130,2025-10-15,Aarav Kulkarni,,Smartphone,Electronics,5,18000
+ORD00566,21-Jan-2025,  VIVAAN DESHMUKH ,Nashik,Mouse,Accessories,5,500
+ORD01022,19-Dec-2025,  SNEHA MEHTA ,Solapur,Backpack,Accessories,1,1200
+ORD01026,04-Sep-2025,Aarav Kulkarni,Nashik,mouse ,Accessories,4,500
+ORD01105,27-Feb-2025,Sneha Deshmukh,Pune,Headphones,Electronics,3,1500
+ORD00206,10-Nov-2025,Rohan Joshi,Nagpur,Laptop,Electronics,3,45000
+ORD00035,01/08/2025,  NEHA MEHTA ,Nagpur,Mouse,Accessories,3,500
+ORD00776,2025-10-18,Rohan Mehta,Pune,Backpack,Accessories,3,1200
+ORD00509,2025-03-28,Neha Patil,Nashik,Notebook Pack,Stationery,5,250
+ORD00627,2025-10-21,Vivaan Kulkarni,Solapur,Pen Set,,1,150
+ORD00092,07-Jul-2025,Sneha Sharma,Nashik,Pen Set,Stationery,3,150
+ORD00898,22-Oct-2025,Neha Sharma,Pune,Mouse,Accessories,3,500
+ORD00565,17/09/2025,Neha Sharma,Pune,Office Chair,Furniture,3,6500
+ORD00777,28/12/2025,Kabir Mehta,,Headphones,Electronics,5,1500
+ORD00242,25/06/2025,Neha Patil,Nashik,Notebook Pack,Stationery,2,250
+ORD00014,2025-06-09,Sneha Joshi,Nashik,Keyboard,Accessories,3,900
+ORD00316,10-Aug-2025,  NEHA PATIL ,Nashik,Backpack,Accessories,3,1200
+ORD00601,20/06/2025,Isha Kulkarni,Nashik,Pen Set,Stationery,3,150
+ORD00388,24-May-2025,Neha Sharma,Pune,Pen Set,Stationery,5,150
+ORD00167,09-Oct-2025,Vivaan Joshi,Nashik,Mouse,Accessories,4,500
+ORD00841,2025-07-18,Isha Kulkarni,Nashik,Backpack,Accessories,4,1200
+ORD00021,25/02/2025,Neha Joshi,Nashik,Notebook Pack,Stationery,3,250
+ORD00647,22/06/2025,Isha Sharma,Mumbai,Backpack,Accessories,2,1200
+ORD01155,09/11/2025,Neha Kulkarni,Pune,Study Table,Furniture,1,5200
+ORD00832,17/08/2025,Priya Deshmukh,Nashik,Pen Set,Stationery,1,150
+ORD00563,2025-05-03,Rohan Patil,Nagpur,Study Table,Furniture,4,5200
+ORD00363,2025-02-20,Neha Joshi,Nashik,Notebook Pack,Stationery,2,250
+ORD00687,19/09/2025,Sneha Patil,Solapur,Backpack,Accessories,2,1200
+ORD00958,06/12/2025,Vivaan Joshi,Nashik,Headphones,Electronics,5,1500
+ORD00190,20-Aug-2025,Isha Sharma,Mumbai,Pen Set,Stationery,4,150
+ORD00976,03/05/2025,Diya Mehta,Solapur,Headphones,Electronics,1,1500
+ORD00700,30/04/2025,Sneha Joshi,Nashik,Smartphone,Electronics,1,18000
+ORD00511,31/12/2025,Aditya Sharma,Solapur,Study Table,Furniture,5,5200
+ORD01083,2025-06-26,Diya Deshmukh,Nashik,Backpack,Accessories,2,1200
+ORD00475,2025-11-12,Aditya Kulkarni,Nagpur,Pen Set,Stationery,2,150
+ORD00857,11/12/2025,Neha Joshi,Nashik,Pen Set,Stationery,3,150
+ORD00748,12/08/2025,Neha Sharma,Pune,Notebook Pack,Stationery,5,250
+ORD00253,24/10/2025,  PRIYA JOSHI ,Pune,Mouse,Accessories,4,500
+ORD00022,20-May-2025,Diya Kulkarni,Pune,Keyboard,Accessories,4,900
+ORD00460,2025-02-04,Diya Mehta,Solapur,Pen Set,Stationery,4,150
+ORD01185,27/05/2025,Aditya Sharma,Solapur,Notebook Pack,Stationery,5,250
+ORD00277,2025-05-19,Aditya Joshi,Mumbai,Backpack,Accessories,4,1200
+ORD00956,02/02/2025,Priya Sharma,Mumbai,Pen Set,Stationery,,150
+ORD00662,10/06/2025,Rohan Patil,Nagpur,Mouse,Accessories,3,500
+ORD00386,28-Oct-2025,Aarav Joshi,,Mouse,Accessories,5,500
+ORD00806,28/07/2025,Kabir Joshi,Nagpur,Smartphone,Electronics,3,18000
+ORD00344,14/09/2025,Isha Joshi,Pune,Pen Set,Stationery,4,150
+ORD00770,15/05/2025,Kabir Sharma,Nagpur,office chair ,Furniture,1,6500
+ORD00131,2025-08-28,  ROHAN MEHTA ,Pune,Smartphone,Electronics,1,18000
+ORD00872,11-Nov-2025,  ROHAN MEHTA ,Pune,Keyboard,Accessories,5,900
+ORD01124,25/08/2025,Vivaan Deshmukh,Nashik,Smartphone,Electronics,5,18000
+ORD00088,19-Jan-2025,Diya Patil,Pune,Pen Set,Stationery,1,150
+ORD00331,2025-11-22,Rohan Mehta,Pune,Notebook Pack,Stationery,5,250
+ORD00467,2025-10-12,  ISHA DESHMUKH ,Solapur,Mouse,Accessories,5,500
+ORD00122,2025-09-08,Aarav Sharma,,Laptop,Electronics,3,45000
+ORD01045,2025-02-22,  NEHA JOSHI ,Nashik,Notebook Pack,Stationery,4,250
+ORD01096,24-Jan-2025,Vivaan Mehta,Nashik,Notebook Pack,Stationery,1,250
+ORD01131,2025-11-11,Rohan Deshmukh,Nashik,Mouse,Accessories,4,500
+ORD00861,20/11/2025,Sneha Patil,Solapur,notebook pack ,Stationery,3,250
+ORD01127,04-Jul-2025,Kabir Deshmukh,Mumbai,Headphones,Electronics,4,1500
